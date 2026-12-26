@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "1.1.0",
-  "generatedAtUtc": "2026-11-08T11:59:34Z",
+  "dataVersion": "1.2.0",
+  "generatedAtUtc": "2026-12-26T16:36:16Z",
   "sources": [
     {
       "name": "OCHA COD-AB Iraq",
@@ -99,13 +99,16 @@
         "en": "Markaz Al-Falluja",
         "ku": "ناوەندی فەللووجە"
       },
-      "aliases": [],
+      "aliases": [
+        "الفلوجة",
+        "Al-Falluja Qadha Center"
+      ],
       "center": {
         "lat": 33.353018,
         "lng": 43.768524
       },
       "areaSqKm": 580.11,
-      "wikidataId": null,
+      "wikidataId": "Q142304477",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -215,7 +218,9 @@
         "en": "Al-Obiadi",
         "ku": "عوبەیدی"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Obiadi Nahia"
+      ],
       "center": {
         "lat": 34.103706,
         "lng": 41.363313
@@ -329,14 +334,16 @@
         "ku": "ناوەندی ڕەمادی"
       },
       "aliases": [
-        "ناوەندی ڕومادی"
+        "ناوەندی ڕومادی",
+        "الرمادي",
+        "Al-Ramadi Qadha Center"
       ],
       "center": {
         "lat": 33.415947,
         "lng": 43.092574
       },
       "areaSqKm": 5115.16,
-      "wikidataId": null,
+      "wikidataId": "Q142304446",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -414,13 +421,17 @@
         "en": "Al-Nekhaeeb",
         "ku": "نوخەیب"
       },
-      "aliases": [],
+      "aliases": [
+        "قضاء النخيب",
+        "Al-Nakhaeb Nahia",
+        "Al-Nukhib"
+      ],
       "center": {
         "lat": 32.149703,
         "lng": 41.787318
       },
       "areaSqKm": 39895.4,
-      "wikidataId": null,
+      "wikidataId": "Q12247114",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -466,13 +477,16 @@
         "en": "Markaz Al-Rutba",
         "ku": "ناوەندی ڕوتبە"
       },
-      "aliases": [],
+      "aliases": [
+        "الرطبة",
+        "Al-Rutba Qadha Center"
+      ],
       "center": {
         "lat": 32.988227,
         "lng": 40.918649
       },
       "areaSqKm": 30242.77,
-      "wikidataId": null,
+      "wikidataId": "Q142304443",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -493,7 +507,8 @@
         "ku": "عانە"
       },
       "aliases": [
-        "قضاء عانه"
+        "قضاء عانه",
+        "عانة"
       ],
       "center": {
         "lat": 34.323077,
@@ -520,13 +535,16 @@
         "en": "Markaz Ana",
         "ku": "ناوەندی عانە"
       },
-      "aliases": [],
+      "aliases": [
+        "عانة",
+        "Ana Qadha Center"
+      ],
       "center": {
         "lat": 33.998646,
         "lng": 41.704296
       },
       "areaSqKm": 5397.2,
-      "wikidataId": null,
+      "wikidataId": "Q142304534",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -574,13 +592,15 @@
         "en": "Al-Haqlaniya",
         "ku": "حەقلانیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Haqlaniya Nahia"
+      ],
       "center": {
         "lat": 34.069414,
         "lng": 42.168818
       },
       "areaSqKm": 1546.83,
-      "wikidataId": null,
+      "wikidataId": "Q12247029",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -600,7 +620,10 @@
         "en": "Barwana",
         "ku": "بەروانە"
       },
-      "aliases": [],
+      "aliases": [
+        "بروانة",
+        "Barwana Nahia"
+      ],
       "center": {
         "lat": 34.323557,
         "lng": 42.467008
@@ -692,7 +715,9 @@
         "en": "Al-Baghdady",
         "ku": "بەغدادی"
       },
-      "aliases": [],
+      "aliases": [
+        "Baghdady Nahia"
+      ],
       "center": {
         "lat": 34.04577,
         "lng": 42.67995
@@ -718,13 +743,18 @@
         "en": "Al-Forat",
         "ku": "فورات"
       },
-      "aliases": [],
+      "aliases": [
+        "الفرات (ناحيه)",
+        "ناحية الفرات",
+        "Al-Forat/ Heet Nahia",
+        "Heet Nahia"
+      ],
       "center": {
         "lat": 33.944901,
         "lng": 43.017531
       },
       "areaSqKm": 2596.03,
-      "wikidataId": null,
+      "wikidataId": "Q12190882",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -744,13 +774,15 @@
         "en": "Kubaisa",
         "ku": "کوبەیسە"
       },
-      "aliases": [],
+      "aliases": [
+        "Kubaisa Nahia"
+      ],
       "center": {
         "lat": 33.480261,
         "lng": 42.516438
       },
       "areaSqKm": 2387.16,
-      "wikidataId": null,
+      "wikidataId": "Q12247267",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -867,14 +899,17 @@
         "ku": "عامریە"
       },
       "aliases": [
-        "ناحية العامرية"
+        "ناحية العامرية",
+        "عامرية الصمود",
+        "ناحية عامرية الصمود",
+        "Al-Amirya Qadha Center"
       ],
       "center": {
         "lat": 32.986537,
         "lng": 43.780576
       },
       "areaSqKm": 2613.06,
-      "wikidataId": "Q12247072",
+      "wikidataId": "Q142304533",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -936,14 +971,15 @@
         "ناحية الحبانية",
         "حەببانیە",
         "الحبانية",
-        "Al-Habbaniya"
+        "Al-Habbaniya",
+        "Al-Habbaniya Qadha Center"
       ],
       "center": {
         "lat": 33.32906,
         "lng": 43.465853
       },
       "areaSqKm": 716.08,
-      "wikidataId": "Q12247023",
+      "wikidataId": "Q142304423",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -1001,14 +1037,16 @@
       },
       "aliases": [
         "الكرمة",
-        "Al-Garma"
+        "Al-Garma",
+        "ناحية الكرمة",
+        "Al-Garma Qadha Center"
       ],
       "center": {
         "lat": 33.527384,
         "lng": 43.884923
       },
       "areaSqKm": 1211.46,
-      "wikidataId": "Q12247096",
+      "wikidataId": "Q142304486",
       "isoCode": null,
       "kurdishNameSource": "wikidata",
       "kurdishNameDataset": null,
@@ -1063,14 +1101,16 @@
       "aliases": [
         "ناحية الرمانة",
         "الرمانة",
-        "Al-Rummaneh"
+        "Al-Rummaneh",
+        "العبور",
+        "Al-Obour Qadha Center"
       ],
       "center": {
         "lat": 34.730047,
         "lng": 41.384565
       },
       "areaSqKm": 2232.29,
-      "wikidataId": "Q12247071",
+      "wikidataId": "Q142304546",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -1128,14 +1168,16 @@
       },
       "aliases": [
         "راوه",
-        "Rawa"
+        "Rawa",
+        "راوة",
+        "Rawa Qadha Center"
       ],
       "center": {
         "lat": 34.70271,
         "lng": 42.048653
       },
       "areaSqKm": 5963.95,
-      "wikidataId": null,
+      "wikidataId": "Q142304522",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -1186,7 +1228,9 @@
         "en": "Abu Al-Khaseeb",
         "ku": "ئەبولخەسیب"
       },
-      "aliases": [],
+      "aliases": [
+        "أبي الخصيب"
+      ],
       "center": {
         "lat": 30.335629,
         "lng": 47.992761
@@ -1212,13 +1256,16 @@
         "en": "Al-Siba",
         "ku": "سیبە"
       },
-      "aliases": [],
+      "aliases": [
+        "AL-Seeba",
+        "Siba subdistrict"
+      ],
       "center": {
         "lat": 30.315632,
         "lng": 48.050983
       },
       "areaSqKm": 952.52,
-      "wikidataId": null,
+      "wikidataId": "Q12188676",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -1238,13 +1285,16 @@
         "en": "Markaz Abu Al-Khaseeb",
         "ku": "ناوەندی ئەبولخەسیب"
       },
-      "aliases": [],
+      "aliases": [
+        "أبي الخصيب",
+        "Abu Al-Khaseeb Qadha Center"
+      ],
       "center": {
         "lat": 30.407571,
         "lng": 47.921512
       },
       "areaSqKm": 191.85,
-      "wikidataId": null,
+      "wikidataId": "Q142304412",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -1290,13 +1340,16 @@
         "en": "Markaz Al-Basrah",
         "ku": "ناوەندی بەسرە"
       },
-      "aliases": [],
+      "aliases": [
+        "البصرة",
+        "Al-Basrah Qadha Center"
+      ],
       "center": {
         "lat": 30.452633,
         "lng": 47.766637
       },
       "areaSqKm": 266.04,
-      "wikidataId": null,
+      "wikidataId": "Q142304420",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -1348,7 +1401,7 @@
         "lng": 48.154568
       },
       "areaSqKm": 1082.99,
-      "wikidataId": null,
+      "wikidataId": "Q22690314",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -1368,13 +1421,16 @@
         "en": "Markaz Al-Faw",
         "ku": "ناوەندی فاو"
       },
-      "aliases": [],
+      "aliases": [
+        "الفاو",
+        "Al-Faw Qadha Center"
+      ],
       "center": {
         "lat": 29.915469,
         "lng": 48.467731
       },
       "areaSqKm": 416.97,
-      "wikidataId": null,
+      "wikidataId": "Q142304476",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -1451,13 +1507,16 @@
         "en": "Markaz Al-Midaina",
         "ku": "ناوەندی مەدینە"
       },
-      "aliases": [],
+      "aliases": [
+        "المدينة",
+        "Al-Midaina Qadha Center"
+      ],
       "center": {
         "lat": 30.873505,
         "lng": 47.157755
       },
       "areaSqKm": 420.62,
-      "wikidataId": null,
+      "wikidataId": "Q142304492",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -1594,13 +1653,16 @@
         "en": "Markaz Al-Qurna",
         "ku": "ناوەندی قورنە"
       },
-      "aliases": [],
+      "aliases": [
+        "القرنة",
+        "Al-Qurna Qadha Center"
+      ],
       "center": {
         "lat": 30.999689,
         "lng": 47.456414
       },
       "areaSqKm": 133.15,
-      "wikidataId": null,
+      "wikidataId": "Q142304481",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -1648,13 +1710,16 @@
         "en": "Markaz Al-Zubair",
         "ku": "ناوەندی زوبەیر"
       },
-      "aliases": [],
+      "aliases": [
+        "الزبير",
+        "Al-Zubair Qadha Center"
+      ],
       "center": {
         "lat": 30.444198,
         "lng": 47.516221
       },
       "areaSqKm": 1065.07,
-      "wikidataId": null,
+      "wikidataId": "Q142304451",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -1675,7 +1740,9 @@
         "ku": "ئوم قەسر"
       },
       "aliases": [
-        "Um Qasr subdistrict"
+        "Um Qasr subdistrict",
+        "أم قصر",
+        "Um Qasr Nahia"
       ],
       "center": {
         "lat": 30.162044,
@@ -1760,7 +1827,10 @@
         "en": "Al-Nashwa",
         "ku": "نەشوە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al Nashwa",
+        "Al-Nashwa Nahia"
+      ],
       "center": {
         "lat": 30.889517,
         "lng": 47.634709
@@ -1786,13 +1856,16 @@
         "en": "Markaz Shat Al-Arab",
         "ku": "ناوەندی شەتولعەرەب"
       },
-      "aliases": [],
+      "aliases": [
+        "شط العرب",
+        "Shat Al-Arab Qadha Center"
+      ],
       "center": {
         "lat": 30.757646,
         "lng": 47.85729
       },
       "areaSqKm": 1338.07,
-      "wikidataId": null,
+      "wikidataId": "Q142304528",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -1875,14 +1948,18 @@
       "aliases": [
         "دەیر",
         "الدير",
-        "Al-Dair"
+        "Al-Dair",
+        "دير",
+        "ناحية الدير",
+        "Ad Dayr",
+        "Al-Dair Nahia"
       ],
       "center": {
         "lat": 30.780594,
         "lng": 47.450857
       },
       "areaSqKm": 851.49,
-      "wikidataId": null,
+      "wikidataId": "Q42530423",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -1939,14 +2016,16 @@
       "aliases": [
         "ھارسە",
         "الهارثة",
-        "Al-Hartha"
+        "Al-Hartha",
+        "ناحية الهارثة",
+        "Al-Hartha Qadha Center"
       ],
       "center": {
         "lat": 30.61597,
         "lng": 47.565993
       },
       "areaSqKm": 942.98,
-      "wikidataId": null,
+      "wikidataId": "Q142304505",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -2004,14 +2083,15 @@
       },
       "aliases": [
         "سفوان",
-        "Safwan"
+        "Safwan",
+        "Safwan Nahia"
       ],
       "center": {
         "lat": 29.891282,
         "lng": 46.862937
       },
       "areaSqKm": 8565.33,
-      "wikidataId": null,
+      "wikidataId": "Q142304606",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -2087,13 +2167,16 @@
         "en": "Markaz Al-Khidhir",
         "ku": "ناوەندی خدر"
       },
-      "aliases": [],
+      "aliases": [
+        "الخضر",
+        "Al-Khdhir Qadha Center"
+      ],
       "center": {
         "lat": 31.260503,
         "lng": 45.651629
       },
       "areaSqKm": 1718.17,
-      "wikidataId": null,
+      "wikidataId": "Q142304433",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -2171,13 +2254,16 @@
         "en": "Markaz Al-Rumaitha",
         "ku": "ناوەندی ڕومەیسە"
       },
-      "aliases": [],
+      "aliases": [
+        "الرميثة",
+        "Al-Rumaitha Qadha Center"
+      ],
       "center": {
         "lat": 31.539962,
         "lng": 45.144765
       },
       "areaSqKm": 108.47,
-      "wikidataId": null,
+      "wikidataId": "Q142304448",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -2223,13 +2309,16 @@
         "en": "Markaz Al-Salman",
         "ku": "ناوەندی سەلمان"
       },
-      "aliases": [],
+      "aliases": [
+        "السلمان",
+        "Al-Salman Qadha Center"
+      ],
       "center": {
         "lat": 30.250717,
         "lng": 45.348061
       },
       "areaSqKm": 46555.39,
-      "wikidataId": null,
+      "wikidataId": "Q142304454",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -2385,7 +2474,9 @@
       },
       "aliases": [
         "الهلال",
-        "Al-Hilal"
+        "Al-Hilal",
+        "ناحية الهلال",
+        "Al-Hilal Qadha Center"
       ],
       "center": {
         "lat": 31.386006,
@@ -2446,14 +2537,16 @@
       },
       "aliases": [
         "المجد",
-        "Al-Majd"
+        "Al-Majd",
+        "ناحية المجد",
+        "Al-Majd Qadha Center"
       ],
       "center": {
         "lat": 31.334518,
         "lng": 45.187776
       },
       "areaSqKm": 91.29,
-      "wikidataId": null,
+      "wikidataId": "Q22947392",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -2511,14 +2604,16 @@
       },
       "aliases": [
         "الوركاء",
-        "Al-Warka"
+        "Al-Warka",
+        "ناحية الوركاء",
+        "Al-Warka Qadha Center"
       ],
       "center": {
         "lat": 31.502517,
         "lng": 45.469279
       },
       "areaSqKm": 1113.5,
-      "wikidataId": null,
+      "wikidataId": "Q142304508",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -2606,14 +2701,16 @@
       },
       "aliases": [
         "النجمي",
-        "Al-Najmi"
+        "Al-Najmi",
+        "ناحية النجمي",
+        "Al-Najmi Nahia"
       ],
       "center": {
         "lat": 31.637684,
         "lng": 45.322035
       },
       "areaSqKm": 725.72,
-      "wikidataId": null,
+      "wikidataId": "Q142304502",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -2669,14 +2766,16 @@
       },
       "aliases": [
         "السوير",
-        "Al-Sowair"
+        "Al-Sowair",
+        "ناحية السوير",
+        "Al-Sowair Qadha Center"
       ],
       "center": {
         "lat": 31.217219,
         "lng": 45.300595
       },
       "areaSqKm": 1011.09,
-      "wikidataId": null,
+      "wikidataId": "Q31076246",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -2748,13 +2847,15 @@
         "en": "Al-Huriya",
         "ku": "حوڕڕیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Huriya Nahia"
+      ],
       "center": {
         "lat": 32.076469,
         "lng": 44.477995
       },
       "areaSqKm": 388.61,
-      "wikidataId": null,
+      "wikidataId": "Q20423530",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -2774,13 +2875,16 @@
         "en": "Markaz Al-Kufa",
         "ku": "ناوەندی کووفە"
       },
-      "aliases": [],
+      "aliases": [
+        "الكوفة",
+        "Al-Kufa Qadha Center"
+      ],
       "center": {
         "lat": 32.016265,
         "lng": 44.413701
       },
       "areaSqKm": 130.86,
-      "wikidataId": null,
+      "wikidataId": "Q142304488",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -2866,7 +2970,10 @@
         "en": "Al-Heera",
         "ku": "حیرە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al Hirah Subdistrict",
+        "Al-Heera Nahia"
+      ],
       "center": {
         "lat": 31.773849,
         "lng": 44.47212
@@ -2934,7 +3041,7 @@
         "lng": 43.364066
       },
       "areaSqKm": 38990.39,
-      "wikidataId": null,
+      "wikidataId": "Q6959877",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -2954,13 +3061,15 @@
         "en": "Al-Haydariya",
         "ku": "حەیدەریە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Haydariya Nahia"
+      ],
       "center": {
         "lat": 32.191034,
         "lng": 44.068258
       },
       "areaSqKm": 1248.66,
-      "wikidataId": null,
+      "wikidataId": "Q22690316",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -3006,13 +3115,16 @@
         "en": "Markaz Al-Najaf",
         "ku": "ناوەندی نەجەف"
       },
-      "aliases": [],
+      "aliases": [
+        "النجف",
+        "Al-Najaf Qadha Center"
+      ],
       "center": {
         "lat": 31.914786,
         "lng": 44.195196
       },
       "areaSqKm": 1218.1,
-      "wikidataId": null,
+      "wikidataId": "Q142304501",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -3294,13 +3406,16 @@
         "en": "Markaz Afaq",
         "ku": "ناوەندی عەفەک"
       },
-      "aliases": [],
+      "aliases": [
+        "عفك",
+        "Afaq Qadha Center"
+      ],
       "center": {
         "lat": 32.049195,
         "lng": 45.327795
       },
       "areaSqKm": 531.64,
-      "wikidataId": null,
+      "wikidataId": "Q142304535",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -3382,13 +3497,16 @@
         "en": "Markaz Al-Diwaniya",
         "ku": "ناوەندی دیوانیە"
       },
-      "aliases": [],
+      "aliases": [
+        "الديوانية",
+        "Al-Diwaniya Qadha Center"
+      ],
       "center": {
         "lat": 31.973796,
         "lng": 45.026787
       },
       "areaSqKm": 371.24,
-      "wikidataId": null,
+      "wikidataId": "Q142304439",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -3434,13 +3552,16 @@
         "en": "Markaz Al-Hamza",
         "ku": "ناوەندی حەمزە"
       },
-      "aliases": [],
+      "aliases": [
+        "الحمزة",
+        "Al-Hamza Qadha Center"
+      ],
       "center": {
         "lat": 31.585723,
         "lng": 44.980618
       },
       "areaSqKm": 667.91,
-      "wikidataId": null,
+      "wikidataId": "Q142304429",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -3592,14 +3713,17 @@
       },
       "aliases": [
         "الدغارة",
-        "Al-Daghara"
+        "Al-Daghara",
+        "أكد",
+        "ناحية أكد",
+        "Al-Daghara/Aqed Qadha Center"
       ],
       "center": {
         "lat": 32.148884,
         "lng": 44.907171
       },
       "areaSqKm": 274.58,
-      "wikidataId": null,
+      "wikidataId": "Q142304417",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -3655,14 +3779,15 @@
       },
       "aliases": [
         "البدير",
-        "Al-Bdair"
+        "Al-Bdair",
+        "Al-Badair Qadha Center"
       ],
       "center": {
         "lat": 31.880805,
         "lng": 45.468679
       },
       "areaSqKm": 1969.47,
-      "wikidataId": null,
+      "wikidataId": "Q142304555",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -3718,14 +3843,16 @@
       },
       "aliases": [
         "المهناوية",
-        "Al-Mihanawiya"
+        "Al-Mihanawiya",
+        "ناحية المهناوية",
+        "Al-Mihanawiya Qadha Center"
       ],
       "center": {
         "lat": 31.970579,
         "lng": 44.606799
       },
       "areaSqKm": 520.46,
-      "wikidataId": null,
+      "wikidataId": "Q142304497",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -3782,14 +3909,15 @@
       "aliases": [
         "شافیعیە",
         "الشافعية",
-        "Al-Shafeia"
+        "Al-Shafeia",
+        "Al-Shafeia Qadha Center"
       ],
       "center": {
         "lat": 31.894543,
         "lng": 44.823398
       },
       "areaSqKm": 411.06,
-      "wikidataId": null,
+      "wikidataId": "Q142304574",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -3845,14 +3973,15 @@
       },
       "aliases": [
         "الشنافية",
-        "Al-Shinafiya"
+        "Al-Shinafiya",
+        "Al-Shinafiya Qadha Center"
       ],
       "center": {
         "lat": 31.491929,
         "lng": 44.739086
       },
       "areaSqKm": 1114.96,
-      "wikidataId": null,
+      "wikidataId": "Q142304576",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -3908,14 +4037,16 @@
       },
       "aliases": [
         "السنية",
-        "Al-Saniya"
+        "Al-Saniya",
+        "ناحية السنية",
+        "Al-Saniya Qadha Center"
       ],
       "center": {
         "lat": 32.03817,
         "lng": 44.788488
       },
       "areaSqKm": 211.95,
-      "wikidataId": null,
+      "wikidataId": "Q142304457",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -3971,14 +4102,15 @@
       },
       "aliases": [
         "السدير",
-        "Al-Sadeer"
+        "Al-Sadeer",
+        "Al-Sadeer Qadha Center"
       ],
       "center": {
         "lat": 31.797956,
         "lng": 45.007415
       },
       "areaSqKm": 599.45,
-      "wikidataId": null,
+      "wikidataId": "Q12247055",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -4036,14 +4168,15 @@
       },
       "aliases": [
         "غماس",
-        "Ghammas"
+        "Ghammas",
+        "Gammas Qadha Center"
       ],
       "center": {
         "lat": 31.704897,
         "lng": 44.673929
       },
       "areaSqKm": 428.56,
-      "wikidataId": null,
+      "wikidataId": "Q142304614",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -4098,14 +4231,16 @@
       "aliases": [
         "سۆمەر",
         "سومر",
-        "Sumer"
+        "Sumer",
+        "ناحية سومر",
+        "Sumer Qadha Center"
       ],
       "center": {
         "lat": 32.22364,
         "lng": 45.075134
       },
       "areaSqKm": 622.53,
-      "wikidataId": null,
+      "wikidataId": "Q12247215",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -4380,13 +4515,16 @@
         "en": "Markaz Chamchamal",
         "ku": "ناوەندی چەمچەماڵ"
       },
-      "aliases": [],
+      "aliases": [
+        "جمجمال",
+        "Chamchamal Qadha Center"
+      ],
       "center": {
         "lat": 35.494535,
         "lng": 44.940639
       },
       "areaSqKm": 766.57,
-      "wikidataId": null,
+      "wikidataId": "Q126710429",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -4406,13 +4544,15 @@
         "en": "Kadr Karam",
         "ku": "قادرکەرەم"
       },
-      "aliases": [],
+      "aliases": [
+        "Qader Karam Nahia"
+      ],
       "center": {
         "lat": 35.189591,
         "lng": 44.887299
       },
       "areaSqKm": 1486.76,
-      "wikidataId": "Q12231940",
+      "wikidataId": "Q126710430",
       "isoCode": null,
       "kurdishNameSource": "wikidata",
       "kurdishNameDataset": null,
@@ -4433,7 +4573,8 @@
         "ku": "سەنگاو"
       },
       "aliases": [
-        "ناحية سنكاو"
+        "ناحية سنكاو",
+        "Sangaw Nahia"
       ],
       "center": {
         "lat": 35.246101,
@@ -4561,13 +4702,16 @@
         "en": "Markaz Derbendikhan",
         "ku": "ناوەندی دەربەندیخان"
       },
-      "aliases": [],
+      "aliases": [
+        "دربندخان",
+        "Derbendikhan Qadha Center"
+      ],
       "center": {
         "lat": 35.185599,
         "lng": 45.712881
       },
       "areaSqKm": 530.08,
-      "wikidataId": null,
+      "wikidataId": "Q126710410",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -4676,13 +4820,15 @@
         "en": "Sourdash",
         "ku": "سورداش"
       },
-      "aliases": [],
+      "aliases": [
+        "Sordash Nahia"
+      ],
       "center": {
         "lat": 35.821196,
         "lng": 45.123856
       },
       "areaSqKm": 665.98,
-      "wikidataId": null,
+      "wikidataId": "Q26856213",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -4917,13 +5063,16 @@
         "en": "Markaz Kalar",
         "ku": "ناوەندی کەلار"
       },
-      "aliases": [],
+      "aliases": [
+        "كلار",
+        "Kalar Qadha Center"
+      ],
       "center": {
         "lat": 34.676064,
         "lng": 45.356605
       },
       "areaSqKm": 395.31,
-      "wikidataId": null,
+      "wikidataId": "Q126710439",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -4943,13 +5092,15 @@
         "en": "Bebaz",
         "ku": "بێباز"
       },
-      "aliases": [],
+      "aliases": [
+        "Bibaz Nahia"
+      ],
       "center": {
         "lat": 34.959404,
         "lng": 45.485313
       },
       "areaSqKm": 952.18,
-      "wikidataId": "Q141237514",
+      "wikidataId": "Q120082966",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -5096,7 +5247,10 @@
         "en": "Karmak",
         "ku": "کەرمک"
       },
-      "aliases": [],
+      "aliases": [
+        "Garmak Nahia",
+        "Karmak Nahia"
+      ],
       "center": {
         "lat": 35.765897,
         "lng": 46.065233
@@ -5122,13 +5276,16 @@
         "en": "Markaz Panjwin",
         "ku": "ناوەندی پێنجوێن"
       },
-      "aliases": [],
+      "aliases": [
+        "بنجوين",
+        "Benjween Qadha Center"
+      ],
       "center": {
         "lat": 35.562887,
         "lng": 45.922208
       },
       "areaSqKm": 326.96,
-      "wikidataId": null,
+      "wikidataId": "Q126710416",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -5209,7 +5366,9 @@
         "en": "Hero",
         "ku": "ھێرۆ"
       },
-      "aliases": [],
+      "aliases": [
+        "Hero Nahia"
+      ],
       "center": {
         "lat": 36.089184,
         "lng": 45.29085
@@ -5235,13 +5394,16 @@
         "en": "Nawdasht",
         "ku": "ناودەشت"
       },
-      "aliases": [],
+      "aliases": [
+        "Nawadesht Nahia",
+        "Sangasar"
+      ],
       "center": {
         "lat": 36.348038,
         "lng": 45.053257
       },
       "areaSqKm": 836.29,
-      "wikidataId": null,
+      "wikidataId": "Q5990379",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -5485,13 +5647,16 @@
         "en": "Markaz Rania",
         "ku": "ناوەندی ڕانیە"
       },
-      "aliases": [],
+      "aliases": [
+        "رانية",
+        "Ranya Qadha Center"
+      ],
       "center": {
         "lat": 36.262371,
         "lng": 44.83894
       },
       "areaSqKm": 510.24,
-      "wikidataId": null,
+      "wikidataId": "Q126710435",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -5656,7 +5821,9 @@
         "en": "Sharbazher",
         "ku": "شارباژێڕ"
       },
-      "aliases": [],
+      "aliases": [
+        "شاربازير"
+      ],
       "center": {
         "lat": 35.703434,
         "lng": 45.627902
@@ -5929,7 +6096,8 @@
       "aliases": [
         "Bazyan",
         "بازيان",
-        "Bazian"
+        "Bazian",
+        "Bazyan Nahia"
       ],
       "center": {
         "lat": 35.565712,
@@ -6078,14 +6246,15 @@
       },
       "aliases": [
         "ماوت",
-        "Mawat"
+        "Mawat",
+        "Mout Qadha Center"
       ],
       "center": {
         "lat": 35.838017,
         "lng": 45.400388
       },
       "areaSqKm": 622.12,
-      "wikidataId": null,
+      "wikidataId": "Q126710415",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -6146,14 +6315,15 @@
       },
       "aliases": [
         "قره داغ",
-        "Qaradagh"
+        "Qaradagh",
+        "Qaradagh Qadha Center"
       ],
       "center": {
         "lat": 35.336445,
         "lng": 45.474991
       },
       "areaSqKm": 1276.71,
-      "wikidataId": null,
+      "wikidataId": "Q126710419",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -6249,7 +6419,9 @@
         "ku": "سرۆچک"
       },
       "aliases": [
-        "Siruchik"
+        "Siruchik",
+        "Sarjook Nahia",
+        "Siruchik Subdistrict"
       ],
       "center": {
         "lat": 35.549221,
@@ -6504,13 +6676,18 @@
         "en": "Al-Madhatiya",
         "ku": "مەدحەتیە"
       },
-      "aliases": [],
+      "aliases": [
+        "المدحتيه",
+        "مدحتية",
+        "Al Madhatiyah",
+        "Al-Madhatiya Nahia"
+      ],
       "center": {
         "lat": 32.501434,
         "lng": 44.812176
       },
       "areaSqKm": 863.33,
-      "wikidataId": null,
+      "wikidataId": "Q4531385",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -6596,13 +6773,16 @@
         "en": "Abi Gharaq",
         "ku": "ئەبی غەرەق"
       },
-      "aliases": [],
+      "aliases": [
+        "أبي غرق",
+        "Abi Gharaq Nahia"
+      ],
       "center": {
         "lat": 32.475482,
         "lng": 44.354626
       },
       "areaSqKm": 164.23,
-      "wikidataId": null,
+      "wikidataId": "Q12246993",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -6622,13 +6802,16 @@
         "en": "Markaz Al-Hilla",
         "ku": "ناوەندی حیللە"
       },
-      "aliases": [],
+      "aliases": [
+        "الحلة",
+        "Al-Hilla Qadha Center"
+      ],
       "center": {
         "lat": 32.477774,
         "lng": 44.501669
       },
       "areaSqKm": 278.84,
-      "wikidataId": null,
+      "wikidataId": "Q142304428",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -6674,13 +6857,16 @@
         "en": "Markaz Al-Mahawil",
         "ku": "ناوەندی مەحاویل"
       },
-      "aliases": [],
+      "aliases": [
+        "المحاويل",
+        "Al-Mahawil Qadha Center"
+      ],
       "center": {
         "lat": 32.619776,
         "lng": 44.414192
       },
       "areaSqKm": 180.11,
-      "wikidataId": null,
+      "wikidataId": "Q142304490",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -6700,7 +6886,10 @@
         "en": "Al-Emam",
         "ku": "ئیمام"
       },
-      "aliases": [],
+      "aliases": [
+        "الإمام",
+        "Al-Emam Nahia"
+      ],
       "center": {
         "lat": 32.621597,
         "lng": 44.567243
@@ -6812,13 +7001,20 @@
         "en": "Jurf Al-Sakhar",
         "ku": "جورفولسەخەر"
       },
-      "aliases": [],
+      "aliases": [
+        "جرف الصخر (بلدة)",
+        "جرف النصر",
+        "ناحية جرف الصخر",
+        "Jurf Al-Sakhar Nahia",
+        "Jurf Al-Sakhar Subdistrict",
+        "jurf alsaker"
+      ],
       "center": {
         "lat": 32.804238,
         "lng": 44.20549
       },
       "areaSqKm": 628.85,
-      "wikidataId": null,
+      "wikidataId": "Q6315043",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -6838,13 +7034,16 @@
         "en": "Al-Iskandaria",
         "ku": "ئیسکەندەریە"
       },
-      "aliases": [],
+      "aliases": [
+        "الإسكندرية",
+        "Al-Iskandaria Nahia"
+      ],
       "center": {
         "lat": 32.855063,
         "lng": 44.363594
       },
       "areaSqKm": 388.17,
-      "wikidataId": null,
+      "wikidataId": "Q142304551",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7074,14 +7273,16 @@
       },
       "aliases": [
         "القاسم",
-        "Al-Qasim"
+        "Al-Qasim",
+        "ناحية القاسم",
+        "Al-Qasim Qadha Center"
       ],
       "center": {
         "lat": 32.24963,
         "lng": 44.684427
       },
       "areaSqKm": 637,
-      "wikidataId": null,
+      "wikidataId": "Q142304478",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -7304,7 +7505,8 @@
       },
       "aliases": [
         "مدينة الأعظمية",
-        "ناحية الإعظمية"
+        "ناحية الإعظمية",
+        "الأعظمية"
       ],
       "center": {
         "lat": 33.479316,
@@ -7331,13 +7533,16 @@
         "en": "Markaz Al-Adhamiya",
         "ku": "ناوەندی ئەعزەمیە"
       },
-      "aliases": [],
+      "aliases": [
+        "الأعظمية",
+        "Al-Adhamia Qadha Center"
+      ],
       "center": {
         "lat": 33.375809,
         "lng": 44.384892
       },
       "areaSqKm": 29.01,
-      "wikidataId": null,
+      "wikidataId": "Q26855999",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7357,13 +7562,16 @@
         "en": "Al-Fahama",
         "ku": "فەححامە"
       },
-      "aliases": [],
+      "aliases": [
+        "فحامة",
+        "Al-Fahama Nahia"
+      ],
       "center": {
         "lat": 33.442617,
         "lng": 44.404228
       },
       "areaSqKm": 94.58,
-      "wikidataId": null,
+      "wikidataId": "Q12190870",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7421,7 +7629,7 @@
         "lng": 44.19154
       },
       "areaSqKm": 1583.56,
-      "wikidataId": null,
+      "wikidataId": "Q142183224",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -7441,13 +7649,16 @@
         "en": "Markaz Al-Kadhimiya",
         "ku": "ناوەندی کازمیە"
       },
-      "aliases": [],
+      "aliases": [
+        "الكاظمية",
+        "Al-Kadimiya Qadha Center"
+      ],
       "center": {
         "lat": 33.362695,
         "lng": 44.318108
       },
       "areaSqKm": 26.84,
-      "wikidataId": null,
+      "wikidataId": "Q26856001",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7469,7 +7680,10 @@
       },
       "aliases": [
         "ناحية ذات السلاسل",
-        "Nahiat That as Salasil"
+        "Nahiat That as Salasil",
+        "سما الكاظمية",
+        "Sama al-Kadhimiyah",
+        "That Al Salasil Nahia"
       ],
       "center": {
         "lat": 33.41851,
@@ -7522,7 +7736,10 @@
         "en": "Al-Mamoon",
         "ku": "مەئموون"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Mamoon Nahia",
+        "al-Mamoon Nahia"
+      ],
       "center": {
         "lat": 33.137629,
         "lng": 44.539388
@@ -7548,13 +7765,16 @@
         "en": "Markaz Al-Karkh",
         "ku": "ناوەندی کەرخ"
       },
-      "aliases": [],
+      "aliases": [
+        "الكرخ",
+        "Al-Karkh Qadha Center"
+      ],
       "center": {
         "lat": 33.322357,
         "lng": 44.384497
       },
       "areaSqKm": 24.31,
-      "wikidataId": null,
+      "wikidataId": "Q26856010",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7574,13 +7794,15 @@
         "en": "Al-Mansour",
         "ku": "مەنسوور"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Mansour Nahia"
+      ],
       "center": {
         "lat": 33.293959,
         "lng": 44.303818
       },
       "areaSqKm": 117.4,
-      "wikidataId": null,
+      "wikidataId": "Q26856009",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7629,14 +7851,16 @@
         "ku": "ناوەندی مەدائین"
       },
       "aliases": [
-        "Markaz Al-Madain"
+        "Markaz Al-Madain",
+        "المدائن",
+        "Al-Mada'in Qadha Center"
       ],
       "center": {
         "lat": 33.094046,
         "lng": 44.639422
       },
       "areaSqKm": 229.51,
-      "wikidataId": null,
+      "wikidataId": "Q26856005",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7656,13 +7880,15 @@
         "en": "Al-Jisr",
         "ku": "جیسر"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Jisr Nahia"
+      ],
       "center": {
         "lat": 33.29219,
         "lng": 44.561515
       },
       "areaSqKm": 159.74,
-      "wikidataId": null,
+      "wikidataId": "Q142304560",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7682,7 +7908,9 @@
         "en": "Al-Wihda",
         "ku": "وەحدە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Wihda Nahia"
+      ],
       "center": {
         "lat": 33.259008,
         "lng": 44.741226
@@ -7734,13 +7962,20 @@
         "en": "Markaz Al-Mahmoudiya",
         "ku": "ناوەندی مەحموودیە"
       },
-      "aliases": [],
+      "aliases": [
+        "الأسود",
+        "المحمودية",
+        "ناحية المحمودية",
+        "Aswad",
+        "Mahmoudiyah subdistrict",
+        "Mahmudiya Qadha Center"
+      ],
       "center": {
         "lat": 33.052847,
         "lng": 44.349009
       },
       "areaSqKm": 73.8,
-      "wikidataId": null,
+      "wikidataId": "Q26855989",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7760,13 +7995,15 @@
         "en": "Al-Rasheed",
         "ku": "ڕەشید"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Rasheed Nahia"
+      ],
       "center": {
         "lat": 33.124578,
         "lng": 44.414122
       },
       "areaSqKm": 332.89,
-      "wikidataId": null,
+      "wikidataId": "Q12187787",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7786,13 +8023,16 @@
         "en": "Al-Latifya",
         "ku": "لەتیفیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Latifya Nahia",
+        "al Latifiyah Subdistrict"
+      ],
       "center": {
         "lat": 32.932127,
         "lng": 44.448961
       },
       "areaSqKm": 497.57,
-      "wikidataId": null,
+      "wikidataId": "Q26855990",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7812,13 +8052,17 @@
         "en": "Al-Yousifya",
         "ku": "یووسفیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Yousifya Nahia",
+        "Yousfiyah nahia",
+        "Yusufiyah Subdistrict"
+      ],
       "center": {
         "lat": 33.135475,
         "lng": 44.177037
       },
       "areaSqKm": 518.43,
-      "wikidataId": null,
+      "wikidataId": "Q141118899",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7849,7 +8093,7 @@
         "lng": 44.465477
       },
       "areaSqKm": 173.09,
-      "wikidataId": "Q2271341",
+      "wikidataId": "Q12233166",
       "isoCode": null,
       "kurdishNameSource": "wikidata",
       "kurdishNameDataset": null,
@@ -7869,13 +8113,15 @@
         "en": "Al-Karrada Al-Sharqia",
         "ku": "کەڕادەی شەرقی"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Karrada Al-Sharqia Nahia"
+      ],
       "center": {
         "lat": 33.28598,
         "lng": 44.3997
       },
       "areaSqKm": 81.56,
-      "wikidataId": null,
+      "wikidataId": "Q26856011",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -7895,13 +8141,15 @@
         "en": "Baghdad Al-Jedeeda",
         "ku": "بەغدای نوێ"
       },
-      "aliases": [],
+      "aliases": [
+        "Baghdad Al-Jedeeda Nahia"
+      ],
       "center": {
         "lat": 33.346003,
         "lng": 44.501952
       },
       "areaSqKm": 91.53,
-      "wikidataId": null,
+      "wikidataId": "Q26855984",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -8063,7 +8311,7 @@
         "lng": 44.46453
       },
       "areaSqKm": 78.62,
-      "wikidataId": null,
+      "wikidataId": "Q26855994",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -8122,14 +8370,16 @@
       "aliases": [
         "ئەبو غورەیب",
         "ابي غريب",
-        "Abu Ghraib"
+        "Abu Ghraib",
+        "أبي غريب",
+        "Abu-Gharib Qadha Center"
       ],
       "center": {
         "lat": 33.298674,
         "lng": 44.058848
       },
       "areaSqKm": 665.2,
-      "wikidataId": null,
+      "wikidataId": "Q26855997",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -8252,14 +8502,16 @@
         "ku": "ڕاشدیە"
       },
       "aliases": [
-        "ڕاشیدیە"
+        "ڕاشیدیە",
+        "ناحية الراشدية",
+        "Al-Rashdia Qadha Center"
       ],
       "center": {
         "lat": 33.548056,
         "lng": 44.408478
       },
       "areaSqKm": 131.69,
-      "wikidataId": null,
+      "wikidataId": "Q142304440",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -8317,14 +8569,15 @@
       },
       "aliases": [
         "الطارمية",
-        "Al-Tarmiya"
+        "Al-Tarmiya",
+        "Al-Tarmiya Qadha Center"
       ],
       "center": {
         "lat": 33.649398,
         "lng": 44.250107
       },
       "areaSqKm": 412.87,
-      "wikidataId": null,
+      "wikidataId": "Q26855986",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -8678,13 +8931,16 @@
         "en": "Markaz Al-Amadiya",
         "ku": "ناوەندی ئامێدی"
       },
-      "aliases": [],
+      "aliases": [
+        "العمادية",
+        "Al-Amadia Qadha Center"
+      ],
       "center": {
         "lat": 37.058877,
         "lng": 43.626896
       },
       "areaSqKm": 387.95,
-      "wikidataId": null,
+      "wikidataId": "Q142179541",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -8731,7 +8987,9 @@
         "ku": "سەرسەنگ"
       },
       "aliases": [
-        "ناحیەی سەرسەنگ"
+        "ناحیەی سەرسەنگ",
+        "Sarsank Nahia",
+        "Sarsing Subdistrict"
       ],
       "center": {
         "lat": 36.995438,
@@ -9003,13 +9261,16 @@
         "en": "Markaz Duhok",
         "ku": "ناوەندی دھۆک"
       },
-      "aliases": [],
+      "aliases": [
+        "دهوك",
+        "Duhouk Qadha Center"
+      ],
       "center": {
         "lat": 36.854065,
         "lng": 42.975124
       },
       "areaSqKm": 103.49,
-      "wikidataId": null,
+      "wikidataId": "Q142304519",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -9029,7 +9290,9 @@
         "en": "Zawita",
         "ku": "زاویتە"
       },
-      "aliases": [],
+      "aliases": [
+        "Zawita Nahia"
+      ],
       "center": {
         "lat": 36.900328,
         "lng": 43.133046
@@ -9135,7 +9398,7 @@
         "lng": 42.941714
       },
       "areaSqKm": 34.27,
-      "wikidataId": "Q12230247",
+      "wikidataId": "Q142176949",
       "isoCode": null,
       "kurdishNameSource": "wikidata",
       "kurdishNameDataset": null,
@@ -9155,13 +9418,16 @@
         "en": "Markaz Sumail",
         "ku": "ناوەندی سێمێل"
       },
-      "aliases": [],
+      "aliases": [
+        "سميل",
+        "Sumeil Qadha Center"
+      ],
       "center": {
         "lat": 36.912727,
         "lng": 42.806722
       },
       "areaSqKm": 383.54,
-      "wikidataId": null,
+      "wikidataId": "Q142179538",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -9269,13 +9535,16 @@
         "en": "Markaz Zakho",
         "ku": "ناوەندی زاخۆ"
       },
-      "aliases": [],
+      "aliases": [
+        "زاخو",
+        "Zakhow Qadha Center"
+      ],
       "center": {
         "lat": 37.106287,
         "lng": 42.702908
       },
       "areaSqKm": 288.15,
-      "wikidataId": null,
+      "wikidataId": "Q142304523",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -9295,13 +9564,15 @@
         "en": "Dercar",
         "ku": "دەرکار"
       },
-      "aliases": [],
+      "aliases": [
+        "Darkar (AL Syndi) Nahia"
+      ],
       "center": {
         "lat": 37.227453,
         "lng": 42.793179
       },
       "areaSqKm": 566.67,
-      "wikidataId": null,
+      "wikidataId": "Q142179534",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -9321,7 +9592,10 @@
         "en": "Bateel",
         "ku": "باتێل"
       },
-      "aliases": [],
+      "aliases": [
+        "Bateel Nahia",
+        "Batel"
+      ],
       "center": {
         "lat": 36.971447,
         "lng": 42.650176
@@ -9423,14 +9697,17 @@
       },
       "aliases": [
         "باتيفا",
-        "Batifa"
+        "Batifa",
+        "باطوفا",
+        "ناحية باتيفا",
+        "Batifa Nahia"
       ],
       "center": {
         "lat": 37.227168,
         "lng": 43.056859
       },
       "areaSqKm": 527.95,
-      "wikidataId": null,
+      "wikidataId": "Q136611310",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -9566,13 +9843,15 @@
         "en": "Hibhib",
         "ku": "ھیبھیب"
       },
-      "aliases": [],
+      "aliases": [
+        "Hibhib Nahia"
+      ],
       "center": {
         "lat": 33.71618,
         "lng": 44.479287
       },
       "areaSqKm": 201.31,
-      "wikidataId": null,
+      "wikidataId": "Q142304621",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -9592,13 +9871,16 @@
         "en": "Markaz Al-Khalis",
         "ku": "ناوەندی خالیس"
       },
-      "aliases": [],
+      "aliases": [
+        "الخالص",
+        "Al-Khalis Qadha Center"
+      ],
       "center": {
         "lat": 33.943276,
         "lng": 44.554838
       },
       "areaSqKm": 512.19,
-      "wikidataId": null,
+      "wikidataId": "Q142304431",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -9804,13 +10086,15 @@
         "en": "Al-Wajihia",
         "ku": "وەجیھیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Wajihia Nahia"
+      ],
       "center": {
         "lat": 33.787198,
         "lng": 44.908682
       },
       "areaSqKm": 307.26,
-      "wikidataId": null,
+      "wikidataId": "Q142304591",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -9830,13 +10114,16 @@
         "en": "Markaz Al-Muqdadiya",
         "ku": "ناوەندی شارەبان"
       },
-      "aliases": [],
+      "aliases": [
+        "المقدادية",
+        "Al-Muqdadya Qadha Center"
+      ],
       "center": {
         "lat": 33.959857,
         "lng": 45.012171
       },
       "areaSqKm": 689.61,
-      "wikidataId": null,
+      "wikidataId": "Q142304495",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -9918,13 +10205,16 @@
         "en": "Markaz Baladruz",
         "ku": "ناوەندی بەلەدڕووز"
       },
-      "aliases": [],
+      "aliases": [
+        "بلدروز",
+        "Baladrooz Qadha Center"
+      ],
       "center": {
         "lat": 33.551723,
         "lng": 45.067669
       },
       "areaSqKm": 2095.55,
-      "wikidataId": null,
+      "wikidataId": "Q142304512",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -9970,13 +10260,19 @@
         "en": "Buhriz",
         "ku": "بوھریز"
       },
-      "aliases": [],
+      "aliases": [
+        "أشنونا",
+        "Ashnuna Subdistrict",
+        "Buhruz (Ashnouna) Nahia",
+        "Nahiat Ashnuna",
+        "Nahiat Buhriz"
+      ],
       "center": {
         "lat": 33.60633,
         "lng": 44.696921
       },
       "areaSqKm": 497.79,
-      "wikidataId": null,
+      "wikidataId": "Q141249209",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -9996,13 +10292,15 @@
         "en": "Beni Saad",
         "ku": "بەنی سەعد"
       },
-      "aliases": [],
+      "aliases": [
+        "Beni Saad Nahia"
+      ],
       "center": {
         "lat": 33.64695,
         "lng": 44.544034
       },
       "areaSqKm": 729.17,
-      "wikidataId": null,
+      "wikidataId": "Q134514711",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -10022,7 +10320,10 @@
         "en": "Kanan",
         "ku": "کەنعان"
       },
-      "aliases": [],
+      "aliases": [
+        "Kanaan Nahia",
+        "Kanan Nahia"
+      ],
       "center": {
         "lat": 33.618104,
         "lng": 44.86506
@@ -10178,13 +10479,15 @@
         "en": "Al-Saadiya",
         "ku": "سەعدیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Saadiya Nahia"
+      ],
       "center": {
         "lat": 34.100491,
         "lng": 45.153349
       },
       "areaSqKm": 603.85,
-      "wikidataId": null,
+      "wikidataId": "Q142304572",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -10230,13 +10533,16 @@
         "en": "Midan",
         "ku": "مەیدان"
       },
-      "aliases": [],
+      "aliases": [
+        "Khanaqeen Qadha Center",
+        "Maydan Subdistrict"
+      ],
       "center": {
         "lat": 34.8995,
         "lng": 45.702676
       },
       "areaSqKm": 560.3,
-      "wikidataId": null,
+      "wikidataId": "Q61390516",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -10256,13 +10562,15 @@
         "en": "Jalawla",
         "ku": "جەلەولا"
       },
-      "aliases": [],
+      "aliases": [
+        "Jalawla Nahia"
+      ],
       "center": {
         "lat": 34.322182,
         "lng": 45.074289
       },
       "areaSqKm": 636.89,
-      "wikidataId": null,
+      "wikidataId": "Q142304601",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -10337,7 +10645,9 @@
         "ku": "جەبارە"
       },
       "aliases": [
-        "ناحية في محافظة ديالى العراق"
+        "ناحية في محافظة ديالى العراق",
+        "Jabbara Nahia",
+        "Jubara Nahia"
       ],
       "center": {
         "lat": 34.605907,
@@ -10390,13 +10700,15 @@
         "en": "Qara Tabe",
         "ku": "قەرەتەپە"
       },
-      "aliases": [],
+      "aliases": [
+        "Qarataba Nahia"
+      ],
       "center": {
         "lat": 34.44138,
         "lng": 44.891102
       },
       "areaSqKm": 830.2,
-      "wikidataId": null,
+      "wikidataId": "Q142304615",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -10457,7 +10769,10 @@
       "aliases": [
         "المنصوريه (العراق)",
         "المنصورية",
-        "Al-Mansouriyah"
+        "Al-Mansouriyah",
+        "ناحية المنصورية",
+        "Al Mansouryah",
+        "Al-Mansuriya Qadha Center"
       ],
       "center": {
         "lat": 34.157801,
@@ -10522,14 +10837,15 @@
       },
       "aliases": [
         "مندلي",
-        "Mandali"
+        "Mandali",
+        "Mendili Nahia"
       ],
       "center": {
         "lat": 33.690849,
         "lng": 45.439599
       },
       "areaSqKm": 1520.84,
-      "wikidataId": null,
+      "wikidataId": "Q142304620",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -10549,13 +10865,15 @@
         "en": "Qazanya",
         "ku": "قەزانیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Qazania Nahia"
+      ],
       "center": {
         "lat": 33.393099,
         "lng": 45.598836
       },
       "areaSqKm": 3195.37,
-      "wikidataId": null,
+      "wikidataId": "Q142304616",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -10660,7 +10978,9 @@
         "en": "Erbil",
         "ku": "ھەولێر"
       },
-      "aliases": [],
+      "aliases": [
+        "أربيل"
+      ],
       "center": {
         "lat": 36.090963,
         "lng": 43.993997
@@ -10686,13 +11006,16 @@
         "en": "Markaz Erbil",
         "ku": "ناوەندی ھەولێر"
       },
-      "aliases": [],
+      "aliases": [
+        "أربيل",
+        "Arbil Qadha Center"
+      ],
       "center": {
         "lat": 36.211545,
         "lng": 43.974393
       },
       "areaSqKm": 1443.2,
-      "wikidataId": null,
+      "wikidataId": "Q142304416",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -10819,13 +11142,19 @@
         "en": "Taq Taq",
         "ku": "تەقتەق"
       },
-      "aliases": [],
+      "aliases": [
+        "طقطق",
+        "ناحية طق طق",
+        "Taq-Taq Nahia",
+        "Taqtaq",
+        "Teq Teq"
+      ],
       "center": {
         "lat": 35.962192,
         "lng": 44.491733
       },
       "areaSqKm": 1033.34,
-      "wikidataId": null,
+      "wikidataId": "Q10690972",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -10871,13 +11200,16 @@
         "en": "Markaz Koysinjaq",
         "ku": "ناوەندی کۆیە"
       },
-      "aliases": [],
+      "aliases": [
+        "كويسنجق",
+        "Kuwaisinjaq Qadha Center"
+      ],
       "center": {
         "lat": 36.101535,
         "lng": 44.604263
       },
       "areaSqKm": 532.76,
-      "wikidataId": null,
+      "wikidataId": "Q126707292",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -11042,7 +11374,9 @@
       },
       "aliases": [
         "قراج",
-        "قراچ"
+        "قراچ",
+        "Qarach",
+        "Qaraj Nahia"
       ],
       "center": {
         "lat": 35.59471,
@@ -11069,13 +11403,16 @@
         "en": "Markaz Makhmour",
         "ku": "ناوەندی مەخموور"
       },
-      "aliases": [],
+      "aliases": [
+        "مخمور",
+        "Makhmoor Qadha Center"
+      ],
       "center": {
         "lat": 35.829839,
         "lng": 43.506277
       },
       "areaSqKm": 375.74,
-      "wikidataId": null,
+      "wikidataId": "Q142179551",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -11121,13 +11458,15 @@
         "en": "Gwyer",
         "ku": "گوێڕ"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Kuwair Nahia"
+      ],
       "center": {
         "lat": 36.074672,
         "lng": 43.609708
       },
       "areaSqKm": 592.08,
-      "wikidataId": null,
+      "wikidataId": "Q31076039",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -11173,13 +11512,16 @@
         "en": "Markaz Rawanduz",
         "ku": "ناوەندی ڕەواندز"
       },
-      "aliases": [],
+      "aliases": [
+        "راوندوز",
+        "Rawandoz Qadha Center"
+      ],
       "center": {
         "lat": 36.535292,
         "lng": 44.649656
       },
       "areaSqKm": 596.96,
-      "wikidataId": null,
+      "wikidataId": "Q142179554",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -11762,14 +12104,16 @@
       "aliases": [
         "حەریر",
         "ديرة حرير",
-        "Harir"
+        "Harir",
+        "حرير",
+        "Harir Nahia"
       ],
       "center": {
         "lat": 36.552506,
         "lng": 44.212756
       },
       "areaSqKm": 443.69,
-      "wikidataId": null,
+      "wikidataId": "Q131438497",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -12198,7 +12542,8 @@
         "ku": "بارزان"
       },
       "aliases": [
-        "Barzan, Iraq"
+        "Barzan, Iraq",
+        "Barazan Nahia"
       ],
       "center": {
         "lat": 37.017302,
@@ -12449,7 +12794,9 @@
       "aliases": [
         "Nahiat Sahudin",
         "صلاح الدين",
-        "Salah Al-Din"
+        "Salah Al-Din",
+        "Salah-eldeen Nahia",
+        "Salahudin Subdistrict"
       ],
       "center": {
         "lat": 36.403623,
@@ -12619,14 +12966,16 @@
       },
       "aliases": [
         "قوش تبه",
-        "Qushtappa"
+        "Qushtappa",
+        "قوشتبة",
+        "Qoshtaba Nahia"
       ],
       "center": {
         "lat": 35.951036,
         "lng": 44.019575
       },
       "areaSqKm": 1286.51,
-      "wikidataId": null,
+      "wikidataId": "Q142179559",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -12807,7 +13156,9 @@
         "en": "Diana",
         "ku": "دیانا"
       },
-      "aliases": [],
+      "aliases": [
+        "Diyana Nahia"
+      ],
       "center": {
         "lat": 36.694241,
         "lng": 44.527091
@@ -12925,13 +13276,16 @@
         "en": "Markaz Ain Al-Tamur",
         "ku": "ناوەندی عەینولتەمر"
       },
-      "aliases": [],
+      "aliases": [
+        "عين التمر",
+        "Ain Al-Tamur Qadha Center"
+      ],
       "center": {
         "lat": 32.482565,
         "lng": 43.532713
       },
       "areaSqKm": 1846.58,
-      "wikidataId": null,
+      "wikidataId": "Q142304537",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -12977,13 +13331,16 @@
         "en": "Markaz Al-Hindiya",
         "ku": "ناوەندی ھیندیە"
       },
-      "aliases": [],
+      "aliases": [
+        "الهندية",
+        "Al-Hindiya Qadha Center"
+      ],
       "center": {
         "lat": 32.463957,
         "lng": 44.167091
       },
       "areaSqKm": 423.25,
-      "wikidataId": null,
+      "wikidataId": "Q142304507",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -13068,13 +13425,16 @@
         "en": "Markaz Kerbela",
         "ku": "ناوەندی کەربەلا"
       },
-      "aliases": [],
+      "aliases": [
+        "كربلاء",
+        "Kerbela Qadha Center"
+      ],
       "center": {
         "lat": 32.49002,
         "lng": 43.908366
       },
       "areaSqKm": 2211.25,
-      "wikidataId": null,
+      "wikidataId": "Q142304541",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -13191,14 +13551,16 @@
       },
       "aliases": [
         "الجدول الغربي",
-        "Al-Jadwal Al-Ghrabi"
+        "Al-Jadwal Al-Ghrabi",
+        "ناحية الجدول الغربي",
+        "Al-Jadwal Al-Ghrabi Nahia"
       ],
       "center": {
         "lat": 32.509222,
         "lng": 44.265717
       },
       "areaSqKm": 111.68,
-      "wikidataId": null,
+      "wikidataId": "Q12247016",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -13273,13 +13635,16 @@
         "en": "Markaz Al-Hawiga",
         "ku": "ناوەندی حەویجە"
       },
-      "aliases": [],
+      "aliases": [
+        "الحويجة",
+        "Al-Hawiga Qadha Center"
+      ],
       "center": {
         "lat": 35.374444,
         "lng": 43.847677
       },
       "areaSqKm": 801.83,
-      "wikidataId": null,
+      "wikidataId": "Q126710454",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -13299,13 +13664,16 @@
         "en": "Al-Zab",
         "ku": "زاب"
       },
-      "aliases": [],
+      "aliases": [
+        "ناحية الزاب الاسفل",
+        "Al-Zab Nahia"
+      ],
       "center": {
         "lat": 35.404644,
         "lng": 43.505838
       },
       "areaSqKm": 635.47,
-      "wikidataId": null,
+      "wikidataId": "Q16121166",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -13326,7 +13694,9 @@
         "ku": "ڕیاز"
       },
       "aliases": [
-        "الرياض (ناحية)"
+        "الرياض (ناحية)",
+        "Al-Riyadh Nahia",
+        "Riyadh Subdistrict"
       ],
       "center": {
         "lat": 35.199045,
@@ -13353,13 +13723,16 @@
         "en": "Al-Abbasi",
         "ku": "عەبباسیە"
       },
-      "aliases": [],
+      "aliases": [
+        "العباسي",
+        "Al-Abbasi Nahia"
+      ],
       "center": {
         "lat": 35.235944,
         "lng": 43.597483
       },
       "areaSqKm": 446.73,
-      "wikidataId": null,
+      "wikidataId": "Q126710455",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -13406,7 +13779,9 @@
         "ku": "ڕەشاد"
       },
       "aliases": [
-        "ناحية الرشاد"
+        "ناحية الرشاد",
+        "Al-Rashad Nahia",
+        "al-Rashad Nahia"
       ],
       "center": {
         "lat": 35.015895,
@@ -13433,13 +13808,16 @@
         "en": "Markaz Daquq",
         "ku": "ناوەندی داقووق"
       },
-      "aliases": [],
+      "aliases": [
+        "داقوق",
+        "Daquq Qadha Center"
+      ],
       "center": {
         "lat": 34.995491,
         "lng": 44.364119
       },
       "areaSqKm": 1261.77,
-      "wikidataId": null,
+      "wikidataId": "Q126710453",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -13460,7 +13838,9 @@
         "ku": "دووبز"
       },
       "aliases": [
-        "Dabes"
+        "Dabes",
+        "الدبس",
+        "قضاء دبس"
       ],
       "center": {
         "lat": 35.660009,
@@ -13487,7 +13867,10 @@
         "en": "Sarkran",
         "ku": "سەرگەڕان"
       },
-      "aliases": [],
+      "aliases": [
+        "Sargaran",
+        "Sarkran (Al-Qudis) Nahia"
+      ],
       "center": {
         "lat": 35.683468,
         "lng": 43.936683
@@ -13513,13 +13896,16 @@
         "en": "Markaz Dibis",
         "ku": "ناوەندی دووبز"
       },
-      "aliases": [],
+      "aliases": [
+        "الدبس",
+        "Dibis Qadha Center"
+      ],
       "center": {
         "lat": 35.591581,
         "lng": 44.111162
       },
       "areaSqKm": 467.78,
-      "wikidataId": null,
+      "wikidataId": "Q126710452",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -13565,13 +13951,15 @@
         "en": "Taza Khormato",
         "ku": "تازەخورماتوو"
       },
-      "aliases": [],
+      "aliases": [
+        "Taza Khormato Nahia"
+      ],
       "center": {
         "lat": 35.292276,
         "lng": 44.287377
       },
       "areaSqKm": 329.83,
-      "wikidataId": null,
+      "wikidataId": "Q126710450",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -13591,7 +13979,10 @@
         "en": "Lilan",
         "ku": "لەیلان"
       },
-      "aliases": [],
+      "aliases": [
+        "Laylan",
+        "Laylan Nahia"
+      ],
       "center": {
         "lat": 35.283177,
         "lng": 44.595787
@@ -13617,7 +14008,11 @@
         "en": "Al-Multaka",
         "ku": "مەلا عەبدوڵڵا"
       },
-      "aliases": [],
+      "aliases": [
+        "ملا عبد الله",
+        "ناحية الملتقى",
+        "Al-Multaka (Mula Abdullah) Nahia"
+      ],
       "center": {
         "lat": 35.465306,
         "lng": 44.212138
@@ -13645,7 +14040,9 @@
       },
       "aliases": [
         "ناحية يايجي",
-        "Yaychi"
+        "Yaychi",
+        "Yaychi Nahia",
+        "yayji"
       ],
       "center": {
         "lat": 35.439195,
@@ -13672,7 +14069,9 @@
         "en": "Shwan",
         "ku": "شوان"
       },
-      "aliases": [],
+      "aliases": [
+        "Shwan Nahia"
+      ],
       "center": {
         "lat": 35.715992,
         "lng": 44.569099
@@ -13698,13 +14097,16 @@
         "en": "Markaz Kirkuk",
         "ku": "ناوەندی کەرکووک"
       },
-      "aliases": [],
+      "aliases": [
+        "كركوك",
+        "Kirkuk Qadha Center"
+      ],
       "center": {
         "lat": 35.509552,
         "lng": 44.404118
       },
       "areaSqKm": 426.74,
-      "wikidataId": null,
+      "wikidataId": "Q126710449",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -13726,7 +14128,9 @@
       },
       "aliases": [
         "Nahia Qara Hanjir",
-        "Nahia al-Rabee"
+        "Nahia al-Rabee",
+        "Qara Hanjeer",
+        "Qara Hanjeer (Al-Rabee) Nahia"
       ],
       "center": {
         "lat": 35.472433,
@@ -13753,13 +14157,15 @@
         "en": "Altun Qupri",
         "ku": "پردێ"
       },
-      "aliases": [],
+      "aliases": [
+        "Alton kobry Nahia"
+      ],
       "center": {
         "lat": 35.673138,
         "lng": 44.322342
       },
       "areaSqKm": 625.67,
-      "wikidataId": null,
+      "wikidataId": "Q142304558",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -13923,13 +14329,16 @@
         "en": "Markaz Ali Al-Gharbi",
         "ku": "ناوەندی عەلی غەربی"
       },
-      "aliases": [],
+      "aliases": [
+        "علي الغربي",
+        "Ali Al-Garbi Qadha Center"
+      ],
       "center": {
         "lat": 32.328198,
         "lng": 46.95611
       },
       "areaSqKm": 1012.72,
-      "wikidataId": null,
+      "wikidataId": "Q142304536",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -13949,13 +14358,15 @@
         "en": "Ali Al-Sharki",
         "ku": "عەلی شەرقی"
       },
-      "aliases": [],
+      "aliases": [
+        "Ali Al-Sharqi Nahia"
+      ],
       "center": {
         "lat": 32.420915,
         "lng": 46.680413
       },
       "areaSqKm": 2737.13,
-      "wikidataId": null,
+      "wikidataId": "Q12247246",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14003,13 +14414,15 @@
         "en": "Beni Hasheem",
         "ku": "بەنی ھاشم"
       },
-      "aliases": [],
+      "aliases": [
+        "Bani Hashim Nahia"
+      ],
       "center": {
         "lat": 31.624232,
         "lng": 47.601425
       },
       "areaSqKm": 882.43,
-      "wikidataId": null,
+      "wikidataId": "Q12247135",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14031,7 +14444,9 @@
       },
       "aliases": [
         "المشرح (مدينة)",
-        "Al Halfayah"
+        "Al Halfayah",
+        "Al Mesharah",
+        "Al-Mshsrsh Nahia"
       ],
       "center": {
         "lat": 31.860479,
@@ -14058,13 +14473,16 @@
         "en": "Markaz Al-Kahla",
         "ku": "ناوەندی کەحلا"
       },
-      "aliases": [],
+      "aliases": [
+        "الكحلاء",
+        "Al-Kahla'a Qadha Center"
+      ],
       "center": {
         "lat": 31.64677,
         "lng": 47.302421
       },
       "areaSqKm": 398.88,
-      "wikidataId": null,
+      "wikidataId": "Q142304483",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14112,13 +14530,15 @@
         "en": "Al-Salam",
         "ku": "سەلام"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Salam Nahia"
+      ],
       "center": {
         "lat": 31.381706,
         "lng": 46.846278
       },
       "areaSqKm": 1347.45,
-      "wikidataId": null,
+      "wikidataId": "Q7069262",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14138,13 +14558,16 @@
         "en": "Markaz Al-Maimouna",
         "ku": "ناوەندی مەیموونە"
       },
-      "aliases": [],
+      "aliases": [
+        "الميمونة",
+        "Al-Maimouna Qadha Center"
+      ],
       "center": {
         "lat": 31.626911,
         "lng": 46.777364
       },
       "areaSqKm": 1345.28,
-      "wikidataId": null,
+      "wikidataId": "Q142304499",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14226,13 +14649,17 @@
         "en": "Al-Adel",
         "ku": "عەدل"
       },
-      "aliases": [],
+      "aliases": [
+        "ناحيه العدل",
+        "Al-Adel Nahia",
+        "Al-Adl"
+      ],
       "center": {
         "lat": 31.435344,
         "lng": 47.121834
       },
       "areaSqKm": 1025.79,
-      "wikidataId": null,
+      "wikidataId": "Q12247074",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14352,13 +14779,16 @@
         "en": "Markaz Qalat Saleh",
         "ku": "ناوەندی قەلعەی سالیح"
       },
-      "aliases": [],
+      "aliases": [
+        "قلعة صالح",
+        "Qalat Saleh Qadha Center"
+      ],
       "center": {
         "lat": 31.479377,
         "lng": 47.382553
       },
       "areaSqKm": 282.39,
-      "wikidataId": null,
+      "wikidataId": "Q142304540",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14378,13 +14808,15 @@
         "en": "Al-Aziz",
         "ku": "عوزەیر"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Ezair Nahia"
+      ],
       "center": {
         "lat": 31.406649,
         "lng": 47.490784
       },
       "areaSqKm": 1047.56,
-      "wikidataId": null,
+      "wikidataId": "Q12247076",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14440,14 +14872,16 @@
       },
       "aliases": [
         "كميت",
-        "Kumait"
+        "Kumait",
+        "ناحية كميت",
+        "Kumait Qadha Center"
       ],
       "center": {
         "lat": 31.89944,
         "lng": 46.640369
       },
       "areaSqKm": 1776.77,
-      "wikidataId": null,
+      "wikidataId": "Q12236253",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -14547,13 +14981,15 @@
         "en": "Begeel",
         "ku": "بجیل"
       },
-      "aliases": [],
+      "aliases": [
+        "Bijeel Nahia"
+      ],
       "center": {
         "lat": 36.654979,
         "lng": 44.130048
       },
       "areaSqKm": 337.87,
-      "wikidataId": null,
+      "wikidataId": "Q142179545",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14573,13 +15009,15 @@
         "en": "Kurdsein",
         "ku": "کوردەسین"
       },
-      "aliases": [],
+      "aliases": [
+        "Kurdseen Nahia"
+      ],
       "center": {
         "lat": 36.646584,
         "lng": 43.864543
       },
       "areaSqKm": 654.54,
-      "wikidataId": null,
+      "wikidataId": "Q142179546",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14599,13 +15037,16 @@
         "en": "Dinarta",
         "ku": "دینارتە"
       },
-      "aliases": [],
+      "aliases": [
+        "دينارتا",
+        "نهلة"
+      ],
       "center": {
         "lat": 36.842718,
         "lng": 43.914226
       },
       "areaSqKm": 939,
-      "wikidataId": "Q125275268",
+      "wikidataId": "Q12249033",
       "isoCode": null,
       "kurdishNameSource": "wikidata",
       "kurdishNameDataset": null,
@@ -14625,13 +15066,16 @@
         "en": "Markaz Aqra",
         "ku": "ناوەندی ئاکرێ"
       },
-      "aliases": [],
+      "aliases": [
+        "عقرة",
+        "Akry Qadha Center"
+      ],
       "center": {
         "lat": 36.756505,
         "lng": 43.835344
       },
       "areaSqKm": 165.09,
-      "wikidataId": null,
+      "wikidataId": "Q142179540",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14677,13 +15121,16 @@
         "en": "Markaz Al-Baaj",
         "ku": "ناوەندی بەعاج"
       },
-      "aliases": [],
+      "aliases": [
+        "البعاج",
+        "Al-Baaj Qadha Center"
+      ],
       "center": {
         "lat": 35.62491,
         "lng": 41.694632
       },
       "areaSqKm": 7509.55,
-      "wikidataId": null,
+      "wikidataId": "Q126707288",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14703,13 +15150,15 @@
         "en": "Al-Qahtanya",
         "ku": "قەحتانیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Qahtanya Nahia"
+      ],
       "center": {
         "lat": 36.207283,
         "lng": 41.597251
       },
       "areaSqKm": 1063.3,
-      "wikidataId": null,
+      "wikidataId": "Q126707289",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14759,7 +15208,11 @@
         "en": "Namroud",
         "ku": "نەمروود"
       },
-      "aliases": [],
+      "aliases": [
+        "ناحية النمرود",
+        "Namroiud Nahia",
+        "al-Nimrud Nahia"
+      ],
       "center": {
         "lat": 36.116901,
         "lng": 43.4161
@@ -14785,13 +15238,15 @@
         "en": "Bartilla",
         "ku": "بەرتەلە"
       },
-      "aliases": [],
+      "aliases": [
+        "Bartilla Nahia"
+      ],
       "center": {
         "lat": 36.32822,
         "lng": 43.356218
       },
       "areaSqKm": 203.8,
-      "wikidataId": null,
+      "wikidataId": "Q126707287",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14811,13 +15266,16 @@
         "en": "Markaz Al-Hamdaniya",
         "ku": "ناوەندی حەمدانیە"
       },
-      "aliases": [],
+      "aliases": [
+        "الحمدانية",
+        "Al-Hamdania Qadha Center"
+      ],
       "center": {
         "lat": 36.280413,
         "lng": 43.579344
       },
       "areaSqKm": 541.74,
-      "wikidataId": null,
+      "wikidataId": "Q126707285",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14899,13 +15357,16 @@
         "en": "Markaz Hatra",
         "ku": "ناوەندی حەزەر"
       },
-      "aliases": [],
+      "aliases": [
+        "الحضر",
+        "Al-Hatra Qadha Center"
+      ],
       "center": {
         "lat": 35.589184,
         "lng": 42.504886
       },
       "areaSqKm": 10257.28,
-      "wikidataId": null,
+      "wikidataId": "Q126707290",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -14992,7 +15453,9 @@
       "aliases": [
         "القياره",
         "قيارة",
-        "Qayyarah"
+        "Qayyarah",
+        "Al-Qayarra Nahia",
+        "Qayyarah Subdistrict"
       ],
       "center": {
         "lat": 35.850498,
@@ -15019,13 +15482,15 @@
         "en": "Hammam Al-Alil",
         "ku": "حەممام عەلیل"
       },
-      "aliases": [],
+      "aliases": [
+        "Hammam Al-Alil Nahia"
+      ],
       "center": {
         "lat": 36.142485,
         "lng": 43.092923
       },
       "areaSqKm": 716.7,
-      "wikidataId": null,
+      "wikidataId": "Q126707275",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15046,14 +15511,16 @@
         "ku": "بەعشیقە"
       },
       "aliases": [
-        "Nahiat Bashiqa"
+        "Nahiat Bashiqa",
+        "Bashiqa Nahia",
+        "Bashiqah Subdistrict"
       ],
       "center": {
         "lat": 36.45521,
         "lng": 43.361269
       },
       "areaSqKm": 515.54,
-      "wikidataId": "Q141191483",
+      "wikidataId": "Q126707274",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15223,7 +15690,7 @@
         "lng": 43.41512
       },
       "areaSqKm": 1259.24,
-      "wikidataId": "Q5987917",
+      "wikidataId": "Q142344100",
       "isoCode": null,
       "kurdishNameSource": "wikidata",
       "kurdishNameDataset": null,
@@ -15243,13 +15710,16 @@
         "en": "Markaz Al-Shikhan",
         "ku": "ناوەندی شێخان"
       },
-      "aliases": [],
+      "aliases": [
+        "الشيخان",
+        "Al-Shaikhan Qadha Center"
+      ],
       "center": {
         "lat": 36.618504,
         "lng": 43.364407
       },
       "areaSqKm": 528.26,
-      "wikidataId": null,
+      "wikidataId": "Q126707271",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15391,7 +15861,9 @@
         "ku": "قەیرەوان"
       },
       "aliases": [
-        "Al-Qayrawan"
+        "Al-Qayrawan",
+        "Al-Qairawan Nahia",
+        "Al-Qayrawan Subdistrict"
       ],
       "center": {
         "lat": 36.213834,
@@ -15419,7 +15891,9 @@
         "ku": "سنونێ"
       },
       "aliases": [
-        "Nahiat al-Shamal"
+        "Nahiat al-Shamal",
+        "Al-Shamal Nahia",
+        "al-Shamal Nahia"
       ],
       "center": {
         "lat": 36.474019,
@@ -15446,13 +15920,16 @@
         "en": "Markaz Sinjar",
         "ku": "ناوەندی شنگال"
       },
-      "aliases": [],
+      "aliases": [
+        "سنجار",
+        "Sinjar Qadha Center"
+      ],
       "center": {
         "lat": 36.236564,
         "lng": 41.82814
       },
       "areaSqKm": 637.29,
-      "wikidataId": null,
+      "wikidataId": "Q126707277",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15498,13 +15975,16 @@
         "en": "Markaz Telafar",
         "ku": "ناوەندی تەلەعفەر"
       },
-      "aliases": [],
+      "aliases": [
+        "تلعفر",
+        "Telafar Qadha Center"
+      ],
       "center": {
         "lat": 36.259672,
         "lng": 42.459057
       },
       "areaSqKm": 1309.98,
-      "wikidataId": null,
+      "wikidataId": "Q126707278",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15524,13 +16004,15 @@
         "en": "Al-Ayadiya",
         "ku": "عەیازیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Ayadiya Nahia"
+      ],
       "center": {
         "lat": 36.536121,
         "lng": 42.425537
       },
       "areaSqKm": 578.35,
-      "wikidataId": null,
+      "wikidataId": "Q126707280",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15550,13 +16032,15 @@
         "en": "Zummar",
         "ku": "زوممار"
       },
-      "aliases": [],
+      "aliases": [
+        "Zummar Nahia"
+      ],
       "center": {
         "lat": 36.766137,
         "lng": 42.581654
       },
       "areaSqKm": 1348.6,
-      "wikidataId": null,
+      "wikidataId": "Q26856583",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15576,13 +16060,15 @@
         "en": "Rabia",
         "ku": "ڕەبیعە"
       },
-      "aliases": [],
+      "aliases": [
+        "Rabia Nahia"
+      ],
       "center": {
         "lat": 36.6913,
         "lng": 42.235764
       },
       "areaSqKm": 1506.96,
-      "wikidataId": null,
+      "wikidataId": "Q126707281",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15630,13 +16116,16 @@
         "en": "Markaz Tilkaef",
         "ku": "ناوەندی تلکێف"
       },
-      "aliases": [],
+      "aliases": [
+        "تلكيف",
+        "Tilkaif Qadha Center"
+      ],
       "center": {
         "lat": 36.502887,
         "lng": 43.104551
       },
       "areaSqKm": 462.25,
-      "wikidataId": null,
+      "wikidataId": "Q126707282",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15656,13 +16145,15 @@
         "en": "Al-Qosh",
         "ku": "ئەلقۆش"
       },
-      "aliases": [],
+      "aliases": [
+        "Alkoush Nahia"
+      ],
       "center": {
         "lat": 36.676556,
         "lng": 43.057951
       },
       "areaSqKm": 461.95,
-      "wikidataId": null,
+      "wikidataId": "Q126707283",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15682,13 +16173,15 @@
         "en": "Wana",
         "ku": "وانە"
       },
-      "aliases": [],
+      "aliases": [
+        "Wana Nahia"
+      ],
       "center": {
         "lat": 36.5585,
         "lng": 42.859227
       },
       "areaSqKm": 342.74,
-      "wikidataId": null,
+      "wikidataId": "Q126707284",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -15880,13 +16373,16 @@
         "en": "Markaz Al-Shirqat",
         "ku": "ناوەندی شەرقات"
       },
-      "aliases": [],
+      "aliases": [
+        "الشرقاط",
+        "Al-Shirqat Qadha Center"
+      ],
       "center": {
         "lat": 35.474249,
         "lng": 43.176338
       },
       "areaSqKm": 1423.61,
-      "wikidataId": null,
+      "wikidataId": "Q142304459",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -16042,13 +16538,16 @@
         "en": "Markaz Beygee",
         "ku": "ناوەندی بێجی"
       },
-      "aliases": [],
+      "aliases": [
+        "بيجي",
+        "Beygee Qadha Center"
+      ],
       "center": {
         "lat": 34.897028,
         "lng": 43.516844
       },
       "areaSqKm": 333.23,
-      "wikidataId": null,
+      "wikidataId": "Q142304513",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -16068,13 +16567,15 @@
         "en": "Al-Synia",
         "ku": "سینیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Ssynia Nahia"
+      ],
       "center": {
         "lat": 34.772811,
         "lng": 43.02488
       },
       "areaSqKm": 5295.33,
-      "wikidataId": null,
+      "wikidataId": "Q142304580",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -16094,7 +16595,10 @@
         "en": "Makkhoul",
         "ku": "مەکحوول"
       },
-      "aliases": [],
+      "aliases": [
+        "Makhool",
+        "Makhool District"
+      ],
       "center": {
         "lat": 35.201433,
         "lng": 43.205125
@@ -16210,7 +16714,9 @@
         "en": "Yathreb",
         "ku": "یەسریب"
       },
-      "aliases": [],
+      "aliases": [
+        "Yathrib Nahia"
+      ],
       "center": {
         "lat": 33.945351,
         "lng": 44.345762
@@ -16329,7 +16835,11 @@
         "en": "Samarra",
         "ku": "سامەڕا"
       },
-      "aliases": [],
+      "aliases": [
+        "ناحية سامراء",
+        "Samara District",
+        "Samarra District"
+      ],
       "center": {
         "lat": 34.332713,
         "lng": 43.376873
@@ -16356,7 +16866,8 @@
         "ku": "موعتەسیم"
       },
       "aliases": [
-        "المعتصم (ناحيه)"
+        "المعتصم (ناحيه)",
+        "Al-Muotasim Nahia"
       ],
       "center": {
         "lat": 34.127956,
@@ -16383,7 +16894,11 @@
         "en": "Al-Tharthar",
         "ku": "سەرسار"
       },
-      "aliases": [],
+      "aliases": [
+        "الحويش",
+        "Al Tharthar Nahia",
+        "Al-thirthar"
+      ],
       "center": {
         "lat": 34.158876,
         "lng": 43.43796
@@ -16409,13 +16924,16 @@
         "en": "Markaz Samarra",
         "ku": "ناوەندی سامەڕا"
       },
-      "aliases": [],
+      "aliases": [
+        "سامراء",
+        "Samarra Qadha Center"
+      ],
       "center": {
         "lat": 34.275416,
         "lng": 44.167268
       },
       "areaSqKm": 780.05,
-      "wikidataId": null,
+      "wikidataId": "Q142304524",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -16578,13 +17096,16 @@
         "en": "Markaz Tooz Khurmato",
         "ku": "ناوەندی دووزخورماتوو"
       },
-      "aliases": [],
+      "aliases": [
+        "طوز خورماتو",
+        "Tooz-Khormato Qadha Center"
+      ],
       "center": {
         "lat": 34.931858,
         "lng": 44.705507
       },
       "areaSqKm": 1127.92,
-      "wikidataId": null,
+      "wikidataId": "Q142304532",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -16604,13 +17125,16 @@
         "en": "Sulaiman Baig",
         "ku": "سلێمان بەگ"
       },
-      "aliases": [],
+      "aliases": [
+        "سليمان بك",
+        "Sulaiman Baig Nahia"
+      ],
       "center": {
         "lat": 34.773609,
         "lng": 44.711814
       },
       "areaSqKm": 270.36,
-      "wikidataId": null,
+      "wikidataId": "Q142304607",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -16671,14 +17195,15 @@
       },
       "aliases": [
         "الدجيل",
-        "Al-Dujeel"
+        "Al-Dujeel",
+        "Al-Dijail Qadha Center"
       ],
       "center": {
         "lat": 33.79607,
         "lng": 43.9098
       },
       "areaSqKm": 1389.77,
-      "wikidataId": null,
+      "wikidataId": "Q142304434",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -16744,14 +17269,16 @@
       "aliases": [
         "زولووعیە",
         "الضلوعية",
-        "Al-Duloeyah"
+        "Al-Duloeyah",
+        "ناحية الضلوعية",
+        "Al-Dholoia Qadha Center"
       ],
       "center": {
         "lat": 34.110596,
         "lng": 44.253423
       },
       "areaSqKm": 351.66,
-      "wikidataId": null,
+      "wikidataId": "Q142304467",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -16805,14 +17332,16 @@
       },
       "aliases": [
         "العلم",
-        "Al-Alam"
+        "Al-Alam",
+        "ناحية العلم",
+        "Alam Qadha Center"
       ],
       "center": {
         "lat": 34.81113,
         "lng": 43.841802
       },
       "areaSqKm": 1549.93,
-      "wikidataId": "Q12247080",
+      "wikidataId": "Q142304470",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -16870,14 +17399,16 @@
       },
       "aliases": [
         "آمرلي",
-        "Ameraly"
+        "Ameraly",
+        "ناحية آمرلي",
+        "Amerly Qadha Center"
       ],
       "center": {
         "lat": 34.677131,
         "lng": 44.531242
       },
       "areaSqKm": 715.09,
-      "wikidataId": null,
+      "wikidataId": "Q142304509",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -16951,13 +17482,24 @@
         "en": "Al-Hammar",
         "ku": "حەممار"
       },
-      "aliases": [],
+      "aliases": [
+        "الحمار (مدينة)",
+        "الحمٌار",
+        "الحمّار",
+        "المنار",
+        "ناحية الحمار",
+        "Al Hammar",
+        "Al Manar",
+        "Al-Hammer Nahia",
+        "Al-Hammer Subdistrict",
+        "Al-Manar"
+      ],
       "center": {
         "lat": 30.894213,
         "lng": 46.84227
       },
       "areaSqKm": 792.14,
-      "wikidataId": null,
+      "wikidataId": "Q12186698",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -16977,13 +17519,16 @@
         "en": "Markaz Al-Chibayish",
         "ku": "ناوەندی ئەلچیبەیش"
       },
-      "aliases": [],
+      "aliases": [
+        "الجبايش",
+        "Al-Chibayish Qadha Center"
+      ],
       "center": {
         "lat": 30.877191,
         "lng": 47.015119
       },
       "areaSqKm": 1031.55,
-      "wikidataId": null,
+      "wikidataId": "Q142304422",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -17029,13 +17574,16 @@
         "en": "Markaz Al-Rifai",
         "ku": "ناوەندی ڕیفاعی"
       },
-      "aliases": [],
+      "aliases": [
+        "الرفاعي",
+        "Al-Rifaai Qadha Center"
+      ],
       "center": {
         "lat": 31.719658,
         "lng": 46.183037
       },
       "areaSqKm": 1404.85,
-      "wikidataId": null,
+      "wikidataId": "Q142304445",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -17083,13 +17631,16 @@
         "en": "Markaz Al-Shatra",
         "ku": "ناوەندی شەترە"
       },
-      "aliases": [],
+      "aliases": [
+        "الشطرة",
+        "Al-Shattra Qadha Center"
+      ],
       "center": {
         "lat": 31.433233,
         "lng": 46.188328
       },
       "areaSqKm": 403.4,
-      "wikidataId": null,
+      "wikidataId": "Q142304461",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -17170,14 +17721,16 @@
         "ku": "ناوەندی ناسریە"
       },
       "aliases": [
-        "مركزالناصرية"
+        "مركزالناصرية",
+        "الناصرية",
+        "Al-Nasiriya Qadha Center"
       ],
       "center": {
         "lat": 30.979989,
         "lng": 46.176648
       },
       "areaSqKm": 765.17,
-      "wikidataId": null,
+      "wikidataId": "Q142304500",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -17265,7 +17818,10 @@
         "en": "Al-Fadhliya",
         "ku": "فەزلیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Fadhliya Nahia",
+        "al-Fudhailiyah Nahia"
+      ],
       "center": {
         "lat": 30.799151,
         "lng": 46.379513
@@ -17291,13 +17847,17 @@
         "en": "Akaika",
         "ku": "عەکەیکە"
       },
-      "aliases": [],
+      "aliases": [
+        "العكيكة",
+        "ناحية العكيكة",
+        "Akaika Nahia"
+      ],
       "center": {
         "lat": 30.972839,
         "lng": 46.454208
       },
       "areaSqKm": 266.86,
-      "wikidataId": null,
+      "wikidataId": "Q22690318",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -17393,14 +17953,16 @@
       },
       "aliases": [
         "الدواية",
-        "Al-Dawaya"
+        "Al-Dawaya",
+        "ناحية الدواية",
+        "Al-Dawaya Qadha Center"
       ],
       "center": {
         "lat": 31.479921,
         "lng": 46.425127
       },
       "areaSqKm": 749.86,
-      "wikidataId": null,
+      "wikidataId": "Q142304436",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -17459,14 +18021,16 @@
       "aliases": [
         "Al-Batthaa",
         "البطحاء",
-        "Al-Battha'a"
+        "Al-Battha'a",
+        "ناحية البطحاء",
+        "Al-Battha'a Qadha Center"
       ],
       "center": {
         "lat": 31.094417,
         "lng": 45.986205
       },
       "areaSqKm": 1894.42,
-      "wikidataId": null,
+      "wikidataId": "Q142304421",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -17526,14 +18090,16 @@
       },
       "aliases": [
         "الفجر",
-        "Al-Fajer"
+        "Al-Fajer",
+        "ناحيه الفجر",
+        "Al-Fajer Qadha Center"
       ],
       "center": {
         "lat": 31.885145,
         "lng": 45.870612
       },
       "areaSqKm": 474.62,
-      "wikidataId": null,
+      "wikidataId": "Q12247084",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -17621,14 +18187,17 @@
       },
       "aliases": [
         "الفهود",
-        "Al-Fuhood"
+        "Al-Fuhood",
+        "ناحية الفهود",
+        "Al-Fahd district",
+        "Al-Fhood Qadha Center"
       ],
       "center": {
         "lat": 30.788742,
         "lng": 46.713313
       },
       "areaSqKm": 533.97,
-      "wikidataId": null,
+      "wikidataId": "Q25450206",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -17687,14 +18256,17 @@
       "aliases": [
         "غەڕڕاف",
         "القراف",
-        "Al-Gharraf"
+        "Al-Gharraf",
+        "الغراف",
+        "ناحية الغراف",
+        "Al-Gharraf Qadha Center"
       ],
       "center": {
         "lat": 31.24506,
         "lng": 46.18956
       },
       "areaSqKm": 657.28,
-      "wikidataId": null,
+      "wikidataId": "Q142304473",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -17780,7 +18352,11 @@
       },
       "aliases": [
         "الاصلاح",
-        "Al-Islah"
+        "Al-Islah",
+        "الإصلاح",
+        "ناحية الإصلاح",
+        "Al Islah",
+        "Al-Islah Qadha Center"
       ],
       "center": {
         "lat": 31.230824,
@@ -17841,14 +18417,16 @@
       },
       "aliases": [
         "النصر",
-        "Al-Nasr"
+        "Al-Nasr",
+        "ناحية النصر",
+        "Al-Nasr Qadha Center"
       ],
       "center": {
         "lat": 31.469351,
         "lng": 45.954184
       },
       "areaSqKm": 935.98,
-      "wikidataId": null,
+      "wikidataId": "Q142304503",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -17902,13 +18480,15 @@
         "en": "Al-Tar",
         "ku": "تار"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Ttar Nahia"
+      ],
       "center": {
         "lat": 30.926204,
         "lng": 46.653814
       },
       "areaSqKm": 162.75,
-      "wikidataId": null,
+      "wikidataId": "Q25452312",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -17930,14 +18510,17 @@
       },
       "aliases": [
         "كرمة بني سعد",
-        "Garmat Beni Said"
+        "Garmat Beni Said",
+        "كرمة بني سعيد",
+        "ناحية كرمة بني سعيد",
+        "Garmat Beni Said Qadha Center"
       ],
       "center": {
         "lat": 30.782588,
         "lng": 46.601566
       },
       "areaSqKm": 362.94,
-      "wikidataId": null,
+      "wikidataId": "Q142304542",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -17992,14 +18575,17 @@
       "aliases": [
         "قەلعەت سوککەر",
         "قلعة السكر",
-        "Qalat Siker"
+        "Qalat Siker",
+        "قلعة سكر",
+        "ناحية قلعة سكر",
+        "Qalat Siker Qadha Center"
       ],
       "center": {
         "lat": 31.83592,
         "lng": 46.073192
       },
       "areaSqKm": 739.4,
-      "wikidataId": null,
+      "wikidataId": "Q142304539",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -18056,14 +18642,16 @@
       "aliases": [
         "سيد خليل",
         "سيد دخيل",
-        "Said Dekhil"
+        "Said Dekhil",
+        "ناحية سيد دخيل",
+        "Said Dekhil Qadha Center"
       ],
       "center": {
         "lat": 31.173501,
         "lng": 46.421172
       },
       "areaSqKm": 500.18,
-      "wikidataId": null,
+      "wikidataId": "Q142304527",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -18135,13 +18723,15 @@
         "en": "Al-Bashaer",
         "ku": "بەشائیر"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Bashaer Nahia"
+      ],
       "center": {
         "lat": 32.195771,
         "lng": 46.160671
       },
       "areaSqKm": 952.35,
-      "wikidataId": null,
+      "wikidataId": "Q22684855",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -18226,13 +18816,16 @@
         "en": "Wasit",
         "ku": "واسیت"
       },
-      "aliases": [],
+      "aliases": [
+        "واسط (مدينة)",
+        "Wasit Nahia"
+      ],
       "center": {
         "lat": 32.311005,
         "lng": 46.267352
       },
       "areaSqKm": 2050.77,
-      "wikidataId": null,
+      "wikidataId": "Q12247372",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -18252,13 +18845,15 @@
         "en": "Shaekh Saad",
         "ku": "شێخ سەعد"
       },
-      "aliases": [],
+      "aliases": [
+        "Shaekh Saad Nahia"
+      ],
       "center": {
         "lat": 32.66368,
         "lng": 46.313269
       },
       "areaSqKm": 1727.39,
-      "wikidataId": null,
+      "wikidataId": "Q142304610",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -18278,13 +18873,16 @@
         "en": "Markaz Al-Kut",
         "ku": "ناوەندی کووت"
       },
-      "aliases": [],
+      "aliases": [
+        "الكوت",
+        "Al-Kut Qadha Center"
+      ],
       "center": {
         "lat": 32.645327,
         "lng": 45.819518
       },
       "areaSqKm": 1297.34,
-      "wikidataId": null,
+      "wikidataId": "Q142304487",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -18362,13 +18960,16 @@
         "en": "Markaz Al-Noamaniya",
         "ku": "ناوەندی نوعمانیە"
       },
-      "aliases": [],
+      "aliases": [
+        "النعمانية",
+        "Al-Noamaniya Qadha Center"
+      ],
       "center": {
         "lat": 32.551108,
         "lng": 45.360558
       },
       "areaSqKm": 1040.46,
-      "wikidataId": null,
+      "wikidataId": "Q142304504",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -18414,13 +19015,15 @@
         "en": "Al-Shehamiya",
         "ku": "شوحەیمیە"
       },
-      "aliases": [],
+      "aliases": [
+        "Al-Shehamiya Nahia"
+      ],
       "center": {
         "lat": 32.681997,
         "lng": 45.004741
       },
       "areaSqKm": 600.93,
-      "wikidataId": null,
+      "wikidataId": "Q142304575",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -18440,13 +19043,16 @@
         "en": "Markaz Al-Suwaira",
         "ku": "ناوەندی سوەیرە"
       },
-      "aliases": [],
+      "aliases": [
+        "الصويرة",
+        "Al-Suwaira Qadha Center"
+      ],
       "center": {
         "lat": 32.904163,
         "lng": 44.759145
       },
       "areaSqKm": 628.09,
-      "wikidataId": null,
+      "wikidataId": "Q142304466",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -18466,13 +19072,16 @@
         "en": "Al-Hafriya",
         "ku": "حەفریە"
       },
-      "aliases": [],
+      "aliases": [
+        "تاج الدين",
+        "Taj-eldeen (AlHafriya) Nahia"
+      ],
       "center": {
         "lat": 33.06016,
         "lng": 44.817784
       },
       "areaSqKm": 307.49,
-      "wikidataId": null,
+      "wikidataId": "Q142304597",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -18521,13 +19130,16 @@
         "en": "Markaz Badra",
         "ku": "ناوەندی بەدرە"
       },
-      "aliases": [],
+      "aliases": [
+        "بدرة",
+        "Badra Qadha Center"
+      ],
       "center": {
         "lat": 33.191332,
         "lng": 45.943191
       },
       "areaSqKm": 1612.69,
-      "wikidataId": null,
+      "wikidataId": "Q142304510",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -18547,13 +19159,15 @@
         "en": "Jassan",
         "ku": "جەسسان"
       },
-      "aliases": [],
+      "aliases": [
+        "Jassan Nahia"
+      ],
       "center": {
         "lat": 32.880137,
         "lng": 45.841936
       },
       "areaSqKm": 1877.53,
-      "wikidataId": null,
+      "wikidataId": "Q142304600",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -18641,14 +19255,17 @@
       },
       "aliases": [
         "الاحرار",
-        "Al-Ahrar"
+        "Al-Ahrar",
+        "الأحرار",
+        "ناحية الأحرار",
+        "Al-Ahrar Qadha Center"
       ],
       "center": {
         "lat": 32.332108,
         "lng": 45.625297
       },
       "areaSqKm": 1412.2,
-      "wikidataId": null,
+      "wikidataId": "Q142304418",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -18708,14 +19325,15 @@
       },
       "aliases": [
         "العزيزية",
-        "Al-Aziziya"
+        "Al-Aziziya",
+        "Al-Aziziya Qadha Center"
       ],
       "center": {
         "lat": 32.941309,
         "lng": 45.194994
       },
       "areaSqKm": 2321.57,
-      "wikidataId": null,
+      "wikidataId": "Q142304469",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -18875,14 +19493,16 @@
       "aliases": [
         "موەففەقیە",
         "الموفقية",
-        "Al-Mowafaqiya"
+        "Al-Mowafaqiya",
+        "ناحية الموفقية",
+        "Al-Mowafaqiya Qadha Center"
       ],
       "center": {
         "lat": 32.181445,
         "lng": 45.883514
       },
       "areaSqKm": 1089.79,
-      "wikidataId": null,
+      "wikidataId": "Q12247112",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -18942,14 +19562,16 @@
       },
       "aliases": [
         "الزبيدية",
-        "Al-Zubaidiya"
+        "Al-Zubaidiya",
+        "ناحية الزبيدية",
+        "Al-Zubaidiya Qadha Center"
       ],
       "center": {
         "lat": 32.661098,
         "lng": 45.18463
       },
       "areaSqKm": 438.19,
-      "wikidataId": null,
+      "wikidataId": "Q142304450",
       "isoCode": null,
       "kurdishNameSource": "dataset",
       "kurdishNameDataset": "aryzonedev/iraq-cities",
@@ -19026,13 +19648,16 @@
         "en": "Markaz Halabja",
         "ku": "ناوەندی ھەڵەبجە"
       },
-      "aliases": [],
+      "aliases": [
+        "حلبجة",
+        "Halabja Qadha Center"
+      ],
       "center": {
         "lat": 35.105837,
         "lng": 45.950256
       },
       "areaSqKm": 705.83,
-      "wikidataId": null,
+      "wikidataId": "Q142304516",
       "isoCode": null,
       "kurdishNameSource": "transliterated",
       "kurdishNameDataset": null,
@@ -19121,7 +19746,9 @@
       "aliases": [
         "Byara",
         "بيارة",
-        "Beyara"
+        "Beyara",
+        "Biara Nahia",
+        "Byara Subdistrict"
       ],
       "center": {
         "lat": 35.190968,
