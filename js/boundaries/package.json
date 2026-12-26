@@ -1,6 +1,6 @@
 {
   "name": "iraq-admin-divisions-boundaries",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Offline GPS point to Iraqi sub-district, district and governorate lookup for iraq-admin-divisions, using real OCHA polygons.",
   "keywords": ["iraq", "governorates", "districts", "address", "arabic", "kurdish", "geo", "gps", "pcode", "typescript"],
   "author": "Ammar Kamil",
@@ -34,6 +34,6 @@
     "prepublishOnly": "npm --prefix .. run build && npm --prefix .. test"
   },
   "dependencies": {
-    "iraq-admin-divisions": "~1.1.0"
+    "iraq-admin-divisions": "~1.2.0"
   }
 }
