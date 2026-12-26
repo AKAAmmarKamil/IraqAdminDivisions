@@ -8,8 +8,9 @@ public sealed class RepoLayout
 
     public string Root { get; }
     public string CacheDirectory => Path.Combine(Root, "tools", ".cache");
-    public string OchaCachePath => Path.Combine(CacheDirectory, "irq_admin_boundaries.xlsx");
-    public string OchaGeoJsonCachePath => Path.Combine(CacheDirectory, "irq_admin_boundaries.geojson.zip");
+    private string OchaSourceDirectory => Path.Combine(SourcesDirectory, "ocha-cod-ab");
+    public string OchaWorkbookPath => Path.Combine(OchaSourceDirectory, "irq_admin_boundaries.xlsx");
+    public string OchaGeoJsonPath => Path.Combine(OchaSourceDirectory, "irq_admin_boundaries.geojson.zip");
     public string WikidataItemsCachePath => Path.Combine(CacheDirectory, "wikidata-items.json");
     public string WikidataLabelsCachePath => Path.Combine(CacheDirectory, "wikidata-labels.json");
     public string WikidataIsoCachePath => Path.Combine(CacheDirectory, "wikidata-iso.json");
