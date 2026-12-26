@@ -3,6 +3,11 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/); versions follow [SemVer](https://semver.org/).
 From 1.1.0 on, published codes are never removed (see README, "Code stability").
 
+## [Unreleased]
+
+### Added
+- npm packages `iraq-admin-divisions` and `iraq-admin-divisions-boundaries` (`js/`), version 1.1.0, data version 1.1.0: the same answers as .NET for addresses, hierarchy, search, nearest and locate, checked by the files in `conformance/`. ESM and CommonJS with types, no third-party dependencies, Node 18+ and browsers. .NET `IraqBoundaries.Contains` is `containsPoint` there.
+
 ## [1.1.0] - 2026-11-08
 
 The 2024 census. 1.0.1 had no downloads, so this release is the baseline: from 1.1.0 on, a released code is never removed.

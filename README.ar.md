@@ -34,6 +34,15 @@ dotnet add package IraqAdminDivisions.AspNetCore   # اختياري: HTTP endpoi
 
 تدعم `netstandard2.0` و`net8.0` (من .NET Framework 4.6.1 إلى أحدث .NET)، ومتوافقة مع Trimming وNative AOT على .NET 8 فما فوق.
 
+## JavaScript و TypeScript
+
+نفس البيانات ونفس النتائج على npm، تعمل على Node 18 فأحدث وعلى المتصفح: [`iraq-admin-divisions`](js/core/README.md) (مع مثال قوائم منسدلة متتالية بـ React) و[`iraq-admin-divisions-boundaries`](js/boundaries/README.md) (من GPS إلى العنوان).
+
+```bash
+npm install iraq-admin-divisions
+npm install iraq-admin-divisions-boundaries   # اختياري: من GPS إلى العنوان
+```
+
 ## البداية السريعة
 
 ### ١. خزّن رمزاً واحداً

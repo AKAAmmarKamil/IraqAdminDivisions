@@ -1,0 +1,14 @@
+{
+  "name": "iraq-admin-divisions-workspace",
+  "private": true,
+  "type": "module",
+  "workspaces": ["core", "boundaries"],
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "build": "npm run data && npm run build -w core && npm run build -w boundaries",
+    "test": "node --test core/test/core.test.mjs boundaries/test/boundaries.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}

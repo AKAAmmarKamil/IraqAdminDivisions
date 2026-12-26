@@ -1,0 +1,5 @@
+dist/
+generated/
+*.tgz
+core/LICENSE.txt
+boundaries/LICENSE.txt

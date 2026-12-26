@@ -1,0 +1,36 @@
+{
+  "name": "iraq-admin-divisions",
+  "version": "1.1.0",
+  "description": "Iraq's governorates, districts and sub-districts in Arabic, English and Kurdish with stable codes, tolerant search, hierarchy and address formatting. Offline, no dependencies.",
+  "keywords": ["iraq", "governorates", "districts", "address", "arabic", "kurdish", "geo", "gps", "pcode", "typescript"],
+  "author": "Ammar Kamil",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AKAAmmarKamil/IraqAdminDivisions.git",
+    "directory": "js/core"
+  },
+  "homepage": "https://github.com/AKAAmmarKamil/IraqAdminDivisions#readme",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "node": {
+        "import": { "types": "./dist/esm/index.d.ts", "default": "./dist/esm/node.js" },
+        "require": { "types": "./dist/cjs/index.d.ts", "default": "./dist/cjs/index.js" }
+      },
+      "import": { "types": "./dist/esm/index.d.ts", "default": "./dist/esm/index.js" },
+      "require": { "types": "./dist/cjs/index.d.ts", "default": "./dist/cjs/index.js" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "LICENSE.txt"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc -p . --module esnext --outDir dist/esm && tsc -p . --module commonjs --outDir dist/cjs && node ../scripts/finish-build.mjs",
+    "prepublishOnly": "npm --prefix .. run build && npm --prefix .. test"
+  }
+}

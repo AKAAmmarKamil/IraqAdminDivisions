@@ -7,6 +7,26 @@ dotnet build IraqAdminDivisions.slnx -c Release
 dotnet test IraqAdminDivisions.slnx -c Release
 ```
 
+## JavaScript packages (`js/`)
+
+```bash
+cd js
+npm ci
+npm run build   # also generates the TypeScript data from data/
+npm test
+```
+
+`conformance/` holds what .NET answers, and both sides are tested against it. After a change of data or behaviour, rewrite it and review the diff:
+
+```bash
+UPDATE_CONFORMANCE=1 dotnet test IraqAdminDivisions.slnx -c Release
+```
+
+Releasing to npm is manual and separate from the `v*` tags, which publish to NuGet only:
+
+- Release both packages together with the same version. A data change bumps the minor version, and the `iraq-admin-divisions` range in `js/boundaries/package.json` moves with it (`~x.y.0`).
+- From `js/`: `npm publish -w core`, then `npm publish -w boundaries`.
+
 ## Regenerate the data
 
 ```bash
