@@ -35,6 +35,15 @@ dotnet add package IraqAdminDivisions.AspNetCore   # optional: HTTP endpoints
 
 Targets `netstandard2.0` and `net8.0` (.NET Framework 4.6.1 up to current .NET). Trimming and Native AOT compatible on .NET 8+.
 
+## JavaScript and TypeScript
+
+The same data and the same answers on npm, for Node 18+ and browsers: [`iraq-admin-divisions`](js/core/README.md) (with a React cascading dropdown) and [`iraq-admin-divisions-boundaries`](js/boundaries/README.md) (GPS to address).
+
+```bash
+npm install iraq-admin-divisions
+npm install iraq-admin-divisions-boundaries   # optional: GPS -> address
+```
+
 ## Quick start
 
 ### 1. Store one code

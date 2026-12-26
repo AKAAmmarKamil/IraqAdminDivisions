@@ -1,0 +1,39 @@
+{
+  "name": "iraq-admin-divisions-boundaries",
+  "version": "1.1.0",
+  "description": "Offline GPS point to Iraqi sub-district, district and governorate lookup for iraq-admin-divisions, using real OCHA polygons.",
+  "keywords": ["iraq", "governorates", "districts", "address", "arabic", "kurdish", "geo", "gps", "pcode", "typescript"],
+  "author": "Ammar Kamil",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AKAAmmarKamil/IraqAdminDivisions.git",
+    "directory": "js/boundaries"
+  },
+  "homepage": "https://github.com/AKAAmmarKamil/IraqAdminDivisions#readme",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "node": {
+        "import": { "types": "./dist/esm/index.d.ts", "default": "./dist/esm/node.js" },
+        "require": { "types": "./dist/cjs/index.d.ts", "default": "./dist/cjs/index.js" }
+      },
+      "import": { "types": "./dist/esm/index.d.ts", "default": "./dist/esm/index.js" },
+      "require": { "types": "./dist/cjs/index.d.ts", "default": "./dist/cjs/index.js" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "LICENSE.txt"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc -p . --module esnext --outDir dist/esm && tsc -p . --module commonjs --outDir dist/cjs && node ../scripts/finish-build.mjs",
+    "prepublishOnly": "npm --prefix .. run build && npm --prefix .. test"
+  },
+  "dependencies": {
+    "iraq-admin-divisions": "~1.1.0"
+  }
+}
