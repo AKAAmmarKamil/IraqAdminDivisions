@@ -1,6 +1,6 @@
 {
   "name": "iraq-admin-divisions",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Iraq's governorates, districts and sub-districts in Arabic, English and Kurdish with stable codes, tolerant search, hierarchy and address formatting. Offline, no dependencies.",
   "keywords": ["iraq", "governorates", "districts", "address", "arabic", "kurdish", "geo", "gps", "pcode", "typescript"],
   "author": "Ammar Kamil",

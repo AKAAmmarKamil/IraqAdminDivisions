@@ -5,8 +5,20 @@ From 1.1.0 on, published codes are never removed (see README, "Code stability").
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-26
+
+Data refresh from OCHA (2026-12-18 edition) and Wikidata. No code is added or removed, every released name and alias stays searchable, and released Kurdish names are unchanged.
+
 ### Added
-- npm packages `iraq-admin-divisions` and `iraq-admin-divisions-boundaries` (`js/`), version 1.1.0, data version 1.1.0: the same answers as .NET for addresses, hierarchy, search, nearest and locate, checked by the files in `conformance/`. ESM and CommonJS with types, no third-party dependencies, Node 18+ and browsers. .NET `IraqBoundaries.Contains` is `containsPoint` there.
+- npm packages `iraq-admin-divisions` and `iraq-admin-divisions-boundaries` (`js/`, first published at 1.1.0): the same answers as .NET for addresses, hierarchy, search, nearest and locate, checked by the files in `conformance/`. ESM and CommonJS with types, no third-party dependencies, Node 18+ and browsers. .NET `IraqBoundaries.Contains` is `containsPoint` there.
+- 463 search aliases.
+
+### Changed
+- Boundaries are OCHA's revised polygons. In a sample of 100,000 random points inside Iraq, `Locate` answers differently for 0.53%, 147 of them now falling outside every polygon. The changed points are a median 216 m from an edge and at most 2.6 km (west Anbar). 30 units changed area by more than 1% (at most 10.5%).
+- 198 `WikidataId` values changed, mostly units that had none before.
+
+### Fixed
+- The data refresh runs again: the OCHA files are read from the repository (`data/sources/ocha-cod-ab/`), and released names are kept (`data/overrides/excluded-aliases.tsv` lists the exceptions).
 
 ## [1.1.0] - 2026-11-08
 
