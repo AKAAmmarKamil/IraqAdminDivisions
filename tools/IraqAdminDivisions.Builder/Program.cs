@@ -16,11 +16,8 @@ var shouldRefresh = args.Contains(BuildSettings.RefreshArgument);
 var layout = RepoLayout.Locate();
 var generatedAtUtc = DateTime.UtcNow;
 using var httpClient = BuilderHttpClient.Create();
-var ochaDownloader = new OchaDownloader(httpClient);
 
-var workbookPath = await ochaDownloader.EnsureDownloadedAsync(
-    layout.OchaCachePath, shouldRefresh, BuildSettings.OchaDownloadUrl, BuildSettings.OchaWorkbookDescription);
-var rows = new OchaReader().Read(workbookPath);
+var rows = new OchaReader().Read(layout.OchaWorkbookPath);
 Console.WriteLine($"OCHA: {rows.Count} rows");
 
 var wikidataClient = new WikidataClient(new SparqlRunner(httpClient));
@@ -67,11 +64,9 @@ validationIssues.AddRange(new HierarchyValidator().Validate(mergeResult.Division
 if (validationIssues.Count > 0)
     return await FailAsync(mergeResult);
 
-var geoJsonPath = await ochaDownloader.EnsureDownloadedAsync(
-    layout.OchaGeoJsonCachePath, shouldRefresh, BuildSettings.OchaGeoJsonUrl, BuildSettings.OchaGeoJsonDescription);
 var simplifier = new BoundarySimplifier(BuildSettings.BoundaryToleranceDegrees);
 var boundaries = restructureApplier.ApplyToBoundaries(
-    new OchaBoundariesReader().Read(geoJsonPath).Select(simplifier.Simplify).ToList());
+    new OchaBoundariesReader().Read(layout.OchaGeoJsonPath).Select(simplifier.Simplify).ToList());
 validationIssues.AddRange(new BoundaryValidator().Validate(mergeResult.Divisions, boundaries));
 if (validationIssues.Count > 0)
     return await FailAsync(mergeResult);

@@ -33,7 +33,7 @@ Releasing to npm is manual and separate from the `v*` tags, which publish to NuG
 dotnet run --project tools/IraqAdminDivisions.Builder -- --refresh
 ```
 
-This downloads OCHA and Wikidata, rewrites `data/divisions.json`, `data/exports/` and `reports/build-report.md`.
+This downloads Wikidata, reads the OCHA files committed in `data/sources/ocha-cod-ab/` (see its `SOURCE.md`), rewrites `data/divisions.json`, `data/exports/` and `reports/build-report.md`.
 Run the tests afterwards; the code-stability snapshot test fails if a published code disappears.
 
 ## Data pull requests

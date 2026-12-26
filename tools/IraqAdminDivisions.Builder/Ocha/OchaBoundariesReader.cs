@@ -31,7 +31,7 @@ public sealed class OchaBoundariesReader
 
     private static IEnumerable<DivisionBoundary> ReadFeatures(JsonElement collection, AdminLevel level)
     {
-        var codeProperty = $"adm{(int)level}_pcode";
+        var codeProperty = $"adm{(int)level}_srcid";
         foreach (var feature in collection.GetProperty("features").EnumerateArray())
         {
             var code = feature.GetProperty("properties").GetProperty(codeProperty).GetString();
