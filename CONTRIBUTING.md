@@ -36,6 +36,8 @@ dotnet run --project tools/IraqAdminDivisions.Builder -- --refresh
 This downloads Wikidata, reads the OCHA files committed in `data/sources/ocha-cod-ab/` (see its `SOURCE.md`), rewrites `data/divisions.json`, `data/exports/` and `reports/build-report.md`.
 Run the tests afterwards; the code-stability snapshot test fails if a published code disappears.
 
+The committed `data/divisions.json` counts as released: the builder keeps every name and alias in it (a changed name becomes an alias), keeps its Kurdish names unless `corrections.tsv` changes them, never drops an id to null, and fails if a code is missing. A source alias that is not a name goes in `data/overrides/excluded-aliases.tsv`; it stops new aliases only.
+
 ## Data pull requests
 
 - Never edit `data/` by hand for a bulk change; change the Builder and rerun it.

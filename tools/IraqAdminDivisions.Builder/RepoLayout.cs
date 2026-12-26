@@ -17,6 +17,7 @@ public sealed class RepoLayout
     public string DivisionsJsonPath => Path.Combine(Root, "data", "divisions.json");
     public string CorrectionsPath => Path.Combine(Root, "data", "overrides", "corrections.tsv");
     public string TransliterationsPath => Path.Combine(Root, "data", "overrides", "kurdish-transliterated.tsv");
+    public string ExcludedAliasesPath => Path.Combine(Root, "data", "overrides", "excluded-aliases.tsv");
     public string RestructuresPath => Path.Combine(Root, "data", "overrides", "restructures.json");
     public string SourcesDirectory => Path.Combine(Root, "data", "sources");
     public string BoundariesJsonPath => Path.Combine(Root, "data", "boundaries.json");

@@ -3,7 +3,7 @@ namespace IraqAdminDivisions.Builder.Models;
 public static class BuildSettings
 {
     public const int SchemaVersion = 1;
-    public const string DataVersion = "1.1.0";
+    public const string DataVersion = "1.2.0";
     public const string OchaSourceVersion = "v01";
     public const string UserAgent = "IraqAdminDivisionsBuilder/1.0 (open-source dataset builder; https://github.com/AKAAmmarKamil/IraqAdminDivisions)";
     public const string BoundariesSource = "OCHA COD-AB Iraq " + OchaSourceVersion;

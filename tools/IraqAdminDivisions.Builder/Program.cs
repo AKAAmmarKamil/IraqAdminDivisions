@@ -35,6 +35,10 @@ validationIssues.AddRange(new DivisionValidator().Validate(rows));
 validationIssues.AddRange(new OverridesValidator().Validate(overrides, rows));
 validationIssues.AddRange(new DatasetSourceValidator().Validate(layout.SourcesDirectory));
 validationIssues.AddRange(isoCodes.Issues);
+// Read before anything is written: the committed file is what users already have.
+var released = new JsonDivisionsReader().Read(layout.DivisionsJsonPath);
+var excludedAliases = new ExcludedAliasesReader().Read(layout.ExcludedAliasesPath, validationIssues);
+var preserver = new ReleasedDataPreserver(released, overrides.Corrections, excludedAliases);
 var reportWriter = new BuildReportWriter();
 
 if (validationIssues.Count > 0)
@@ -54,6 +58,10 @@ if (validationIssues.Count > 0)
     return await FailAsync(mergeResult);
 
 mergeResult = mergeResult with { Divisions = restructureApplier.ApplyToDivisions(mergeResult.Divisions) };
+var preservation = preserver.Preserve(mergeResult.Divisions);
+mergeResult = mergeResult with { Divisions = preservation.Divisions };
+validationIssues.AddRange(preservation.Issues);
+validationIssues.AddRange(new MergedDivisionValidator().Validate(mergeResult.Divisions));
 var expectedActiveCounts = BuildSettings.ExpectedCounts.ToDictionary(
     pair => pair.Key, pair => pair.Value + restructureApplier.AddedActiveCount(pair.Key));
 var reparentedCodes = restructureApplier.Restructures
@@ -71,7 +79,7 @@ validationIssues.AddRange(new BoundaryValidator().Validate(mergeResult.Divisions
 if (validationIssues.Count > 0)
     return await FailAsync(mergeResult);
 
-await new JsonDivisionsWriter().WriteAsync(layout.DivisionsJsonPath, mergeResult.Divisions, [.. BuildSettings.Sources, .. crosscheck.UsedSources()], generatedAtUtc);
+await new JsonDivisionsWriter().WriteAsync(layout.DivisionsJsonPath, mergeResult.Divisions, preserver.PreserveSources([.. BuildSettings.Sources, .. crosscheck.UsedSources()]), generatedAtUtc);
 await new CsvDivisionsWriter().WriteAsync(layout.CsvPath, mergeResult.Divisions);
 await new SqlDivisionsWriter().WriteAsync(layout.SqlPath, mergeResult.Divisions);
 await new SqlDivisionsWriter(SqlDialect.SqlServer).WriteAsync(layout.SqlServerPath, mergeResult.Divisions);
