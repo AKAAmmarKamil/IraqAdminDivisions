@@ -1,6 +1,6 @@
 # Kurdish name cross-check
 
-Generated: 2026-12-26 16:36:16Z
+Generated: 2027-01-01 14:32:59Z
 
 ## Policy
 
